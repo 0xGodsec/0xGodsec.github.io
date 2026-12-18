@@ -505,7 +505,7 @@ KOLzSec is a sophisticated hacktivist group with a clear focus on defacing and d
 ### Overview
 
 - **Group Name**: NRSTSEC
-- **Associated Email**: mneng676@gmail.com with password NRSTSEC1285
+- **Associated Email**: mneng676@gmail.com
 - **Activity Period**: Breaches and leaks span from 2023 to 2025, with recent activity noted in August 2025.
 - **Communication Channels**: Primarily via Telegram (nrstsec_official), with additional context from leaked combo files linked to private cloud services.
 
@@ -521,9 +521,9 @@ KOLzSec is a sophisticated hacktivist group with a clear focus on defacing and d
     ![Zone-Xsec attacker archive for NRSTSEC listing 11 homepage defacements from 2024–2025](/assets/img/osint/cambodia-thailand-conflict/zone-xsec.webp){: width="1600" height="572" loading="lazy" decoding="async"}
     
 2. **Data Breaches and Credential Leaks**:
-    - The email mneng676@gmail.com appears across multiple compromised data sets (CDS, CB, UB), with passwords like NRSTSEC1285. This suggests a targeted or opportunistic harvesting of credentials.
+    - The email mneng676@gmail.com appears across multiple compromised data sets (CDS, CB, UB), with reused passwords. This suggests a targeted or opportunistic harvesting of credentials.
     - Leaked documents (redcloud.txt, MIXED.txt, 100K CELESTIAL PRIVATE UP FROM LOGS 1.txt, etc.) contain over 100,000 credential pairs, indicating a large-scale data breach operation, potentially involving NRSTSEC or affiliated groups.
-    - 93 compromised entries for mneng676@gmail.com, with passwords like nengzin1285, leaked since February 20, 2023.
+    - 93 compromised entries for mneng676@gmail.com, leaked since February 20, 2023.
     
     ![StealthMole compromised dataset search for the NRSTSEC email, showing 93 stealer-log results with passwords and IPs redacted](/assets/img/osint/cambodia-thailand-conflict/image-29.webp){: width="976" height="942" loading="lazy" decoding="async"}
     
@@ -531,8 +531,6 @@ KOLzSec is a sophisticated hacktivist group with a clear focus on defacing and d
     - Targeted login pages (e.g., Google, GitHub) and Android URLs suggest phishing campaigns.
         
         ![StealthMole stealer-log record for the NRSTSEC email: GitHub login captured by Stealc on a machine with a Cambodian IP](/assets/img/osint/cambodia-thailand-conflict/image-30.webp){: width="1600" height="826" loading="lazy" decoding="async"}
-        
-        ![Account settings page of a chatbot platform registered to the NRSTSEC email, user name Nengz](/assets/img/osint/cambodia-thailand-conflict/Chatlog_profile.webp){: width="1600" height="825" loading="lazy" decoding="async"}
         
 
 ## Compromised Systems
