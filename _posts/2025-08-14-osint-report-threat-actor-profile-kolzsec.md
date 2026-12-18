@@ -12,21 +12,21 @@ image: /assets/img/osint/kolzsec/image.png
 
 KOLzSec, identified as a hacktivist group, appears to be actively engaged in cyber operations targeting governmental and institutional websites, primarily in Thailand. The group operates under the handle "@KOLzSec" and is associated with other hacking collectives such as #NXBBSEC, #AnonSecKH, #blackcyber, and #NullSec Philippines. The data suggests a coordinated effort to conduct defacements, Distributed Denial of Service (DDoS) attacks, and possibly data breaches, with a focus on promoting justice-related narratives, particularly concerning Cambodia.
 
-![image](/assets/img/osint/kolzsec/image.webp){: width="1251" height="909" loading="lazy" decoding="async"}
+![StealthMole link graph for KOLzSec linking X, Telegram, a South Africa node, a defacement page and posted photos](/assets/img/osint/kolzsec/image.webp){: width="1251" height="909" loading="lazy" decoding="async"}
 
 ## Key Findings
 
 ### Types of Attacks
 
-![image](/assets/img/osint/kolzsec/image-1.webp){: width="1587" height="1010" loading="lazy" decoding="async"}
+![KOLzSec Telegram channel forwarding NXBB-SEC and NullSec Philippines posts claiming defacement of over 100 Thai government sites](/assets/img/osint/kolzsec/image-1.webp){: width="1587" height="1010" loading="lazy" decoding="async"}
 
 - **Website Defacement (Lei$)**: Multiple instances of website defacement are reported, where the group alters the content of targeted sites to display their messages or logos. Examples include the Chiang Mai Provincial Administrative Organization site and over 100 Thai government sites.
 
-![image](/assets/img/osint/kolzsec/image-2.webp){: width="700" height="337" loading="lazy" decoding="async"}
+![Defacement page reading Hacked By NullSec Philippines, signed Lei$, Greetz to K0Lzsec](/assets/img/osint/kolzsec/image-2.webp){: width="700" height="337" loading="lazy" decoding="async"}
 
 - **DDoS Attacks**: Evidence of DDoS attacks is present, notably the takedown of the National Broadcasting and Telecommunications Commission (NBTC) of Thailand has been down, with check-host.net reports confirming downtime.
 
-![image](/assets/img/osint/kolzsec/image-3.webp){: width="1233" height="865" loading="lazy" decoding="async"}
+![Check-host report showing serviceportal.nbtc.go.th refusing connections worldwide, stamped with the KOLzSec logo](/assets/img/osint/kolzsec/image-3.webp){: width="1233" height="865" loading="lazy" decoding="async"}
 
 - **Potential Data Breaches**: References to "proofs" and "check" links suggest that the group may have accessed and exfiltrated data, though specific details on breached data are not fully disclosed in the provided messages.
 
@@ -47,7 +47,7 @@ KOLzSec, identified as a hacktivist group, appears to be actively engaged in cyb
 - **DDoS Campaigns**: Utilization of botnets or coordinated traffic to overwhelm target servers, as seen with the Ministry of Defense and official Thailand site takedowns.
 - **Proof of Concept**: Links to check-host.net reports (e.g., https://check-host.net/check-report/2b9e3f11k45b) are provided to verify downtime or defacement, suggesting a methodical approach to document their attacks.
 
-![image](/assets/img/osint/kolzsec/image-4.webp){: width="1280" height="649" loading="lazy" decoding="async"}
+![Check-host report for a Thai government site with a DDoS tool window, overlaid with the NullSec Philippines logo](/assets/img/osint/kolzsec/image-4.webp){: width="1280" height="649" loading="lazy" decoding="async"}
 
 - **Collaboration**: Mentions of #NullSec Philippines and #JusticeforCambodia indicate possible collaboration with other hacktivist groups, potentially sharing tools or resources.
 
@@ -56,7 +56,7 @@ KOLzSec, identified as a hacktivist group, appears to be actively engaged in cyb
 - **2023-10-30**: Initial channel activity recorded.
 - **2025-06-26**: Active messaging begins with a challenge ("If u wanna fight let's fight bro") and initial target (https://check-host.net/check-report/287694cak3d4).
 
-![image](/assets/img/osint/kolzsec/image-5.webp){: width="1280" height="839" loading="lazy" decoding="async"}
+![Hacktivist meme image showing group logos KOLzSec, KhmerGhost, BL4CK CYB3R, NXBBSEC and H3C4KEDZ above a Blackeye-Thai logo](/assets/img/osint/kolzsec/image-5.webp){: width="1280" height="839" loading="lazy" decoding="async"}
 
 - **2025-06-27 to 2025-06-28**: Escalation with multiple targets, including banks and provincial organizations, accompanied by photo evidence.
 - **2025-08-08 to 2025-08-12**: Peak activity with claims of defacing 100+ sites, targeting high-profile entities like the Ministry of Defense, and DDoS attacks, with a member "Lei$" taking credit.
@@ -66,7 +66,7 @@ KOLzSec, identified as a hacktivist group, appears to be actively engaged in cyb
 - The group’s actions are framed around retaliatory or justice-driven motives, with hashtags like #JusticeforCambodia, #ThailandStartedTheWar, and #OpThailand suggesting a geopolitical conflict, possibly related to Cambodia-Thailand relations.
 - Poetic messages (e.g., "Tides of Justice") and calls for action indicate a propagandistic element to their operations.
 
-![image](/assets/img/osint/kolzsec/image-6.webp){: width="1586" height="1006" loading="lazy" decoding="async"}
+![KOLzSec Telegram post claiming the Royal Thai Navy site was hacked by NullSec Philippines and KOLzSec](/assets/img/osint/kolzsec/image-6.webp){: width="1586" height="1006" loading="lazy" decoding="async"}
 
 ### Tools and Techniques
 
@@ -80,7 +80,7 @@ KOLzSec, identified as a hacktivist group, appears to be actively engaged in cyb
 - **Affiliated Groups**: Links to #AnonSecKH, #NXBBSEC, and #NullSec Philippines suggest a broader network of hacktivists.
 - **Social Media Presence**: Active on X under @KOLzSec
     
-    ![X](/assets/img/osint/kolzsec/X.webp){: width="1600" height="825" loading="lazy" decoding="async"}
+    ![X profile KOLzSec, Cambodia Hacktivist, joined July 2023](/assets/img/osint/kolzsec/X.webp){: width="1600" height="825" loading="lazy" decoding="async"}
     
 
 ## Recommendations

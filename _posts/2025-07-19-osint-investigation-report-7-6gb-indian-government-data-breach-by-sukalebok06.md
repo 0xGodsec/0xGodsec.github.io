@@ -29,7 +29,7 @@ This report documents the OSINT investigation conducted on the actor "SukaLebok0
     - `#BoycottZionism`
     - `#ByteWhisperers`
     
-    ![Screenshot 2025-07-20 033052.png](/assets/img/osint/Screenshot_2025-07-20_033052.webp){: width="1600" height="786" loading="lazy" decoding="async"}
+    ![DarkForums thread by SukaLebok06 advertising a 7.6GB Indian government data breach, with a pro-Palestine message and Byte Whisperers logo](/assets/img/osint/Screenshot_2025-07-20_033052.webp){: width="1600" height="786" loading="lazy" decoding="async"}
     
 
 Sample data allegedly includes:
@@ -51,7 +51,7 @@ Sample data allegedly includes:
 
 As part of the technical reconnaissance, **StealthMole**, a cyber threat intelligence and dark web monitoring platform, was leveraged to map out the extended digital footprint of the threat actor **SukaLebok06**.
 
-![Screenshot 2025-07-20 012509.png](/assets/img/osint/Screenshot_2025-07-20_012509.webp){: width="1600" height="771" loading="lazy" decoding="async"}
+![StealthMole link graph centred on SukaLebok06, connecting Telegram, Instagram, Byte Whisperers, DarkForums threads, file hashes and a Roblox account leak](/assets/img/osint/Screenshot_2025-07-20_012509.webp){: width="1600" height="771" loading="lazy" decoding="async"}
 
 Identify correlated handles across Telegram, Instagram, dark forums, and breached data repositories.
 
@@ -76,13 +76,13 @@ Identify correlated handles across Telegram, Instagram, dark forums, and breache
 
 The digital footprint of **SukaLebok06** has been consistently traced across various platforms using the same
 
-![Screenshot 2025-07-19 021422.png](/assets/img/osint/Screenshot_2025-07-19_021422.webp){: width="1011" height="922" loading="lazy" decoding="async"}
+![Instagram profile sukalebok06_ listing roles at Jawa Barat Error Network, SILIT C2 DDoS service, Six God of Hawk and PentrazyAI, with posts advertising data leaks](/assets/img/osint/Screenshot_2025-07-19_021422.webp){: width="1011" height="922" loading="lazy" decoding="async"}
 
-![Screenshot 2025-07-20 034626.png](/assets/img/osint/Screenshot_2025-07-20_034626.webp){: width="1600" height="931" loading="lazy" decoding="async"}
+![Byte Whisperers Telegram channel reposting the 7.6GB Indian government breach notice, with a data breach banner and the same pro-Palestine message](/assets/img/osint/Screenshot_2025-07-20_034626.webp){: width="1600" height="931" loading="lazy" decoding="async"}
 
-![SukaLebok06_6.png](/assets/img/osint/SukaLebok06_6.webp){: width="390" height="511" loading="lazy" decoding="async"}
+![Telegram profile of SukaLebok06, describing them as CEO and founder of the Byte Whisperers channel](/assets/img/osint/SukaLebok06_6.webp){: width="390" height="511" loading="lazy" decoding="async"}
 
-![SukaLebok06_4.png](/assets/img/osint/SukaLebok06_4.webp){: width="1011" height="910" loading="lazy" decoding="async"}
+![SukaLebok06 Instagram profile with its links menu open, showing a WhatsApp link and a lynk.id page for tools and courses](/assets/img/osint/SukaLebok06_4.webp){: width="1011" height="910" loading="lazy" decoding="async"}
 
 ## **Technical TTPs (Tactics, Techniques, Procedures)**
 
@@ -105,7 +105,7 @@ From Instagram and link directories:
 - **PentryzaAI (Worm GPT Lite version)**: IDR 500K
 - **OSINT & Doxing Services**: IDR 600K
 
-![SukaLebok06_2](/assets/img/osint/SukaLebok06_2-1.webp){: width="1600" height="825" loading="lazy" decoding="async"}
+![Sunda Cyber Hacktivist lynk.id storefront selling a C2 DDoS source code, doxing and OSINT services, leaked database site code and PentrazyAI source](/assets/img/osint/SukaLebok06_2-1.webp){: width="1600" height="825" loading="lazy" decoding="async"}
 
 ## **Telegram Activities**
 
@@ -115,17 +115,17 @@ From Instagram and link directories:
         - Web/Application hacking
         - OSINT & custom scripting
     
-    ![SukaLebok06_7.png](/assets/img/osint/SukaLebok06_7.webp){: width="1600" height="928" loading="lazy" decoding="async"}
+    ![Byte Whisperers Telegram recruitment post forwarded from SukaLebok06, seeking members skilled in DDoS, web hacking, data breaches and OSINT](/assets/img/osint/SukaLebok06_7.webp){: width="1600" height="928" loading="lazy" decoding="async"}
     
     - Pinned Message: Links to Indian Government breach
 - **Other Groups**:
     - **DockHackLearn ID** – Dev/Tool sharing channel
     
-    ![SukaLebok06_5.png](/assets/img/osint/SukaLebok06_5.webp){: width="828" height="622" loading="lazy" decoding="async"}
+    ![Telegram group log for DockHackLearn ID showing SukaLebok06 joining the channel on 14 July 2025, beside chat messages about a bot](/assets/img/osint/SukaLebok06_5.webp){: width="828" height="622" loading="lazy" decoding="async"}
     
     - **PentryzaAI** – AI-based deception/malware platform
         
-        ![SukaLebok06_3.png](/assets/img/osint/SukaLebok06_3.webp){: width="473" height="556" loading="lazy" decoding="async"}
+        ![WhatsApp AI chatbot profile for Pentrazy, presented as a cyber security assistant](/assets/img/osint/SukaLebok06_3.webp){: width="473" height="556" loading="lazy" decoding="async"}
         
 
 ## **Conclusion and Attribution Confidence**

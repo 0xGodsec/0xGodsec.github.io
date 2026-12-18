@@ -40,36 +40,36 @@ The group demonstrated extensive collaboration with multiple threat actors:
 
 H3C4KEDZ, also referenced as "We_H3c4kedz1" in Telegram data, is a Cambodian hacktivist group with a strong presence in the cyber conflict against Thailand. The group’s activities are centered around retaliatory operations tied to the Cambodia-Thailand border dispute, with a focus on high-impact breaches and data exfiltration. Stealth mole tool graphs highlight connections to Thai police URLs (e.g., specialtraining.bop.police.go.th), GitHub repositories (github.com/H3c4kedz), and the Thailand flag (TH), indicating targeted attacks. The Telegram channel "We_H3c4kedz1" (sender_id: -1002888167044) serves as a primary communication hub, with posts dating from July 5, 2025, to August 13, 2025.
 
-![Untitled design.png](/assets/img/osint/Untitled_design.webp){: width="1600" height="900" loading="lazy" decoding="async"}
+![Blurred StealthMole link graph of a Cambodia–Thailand conflict actor linked to dozens of leaked files and a Thailand node](/assets/img/osint/Untitled_design.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
 ### Social Media and Online Presence
 
 - **X Accounts**:
     - @H3C4KEDZ (ID: 1901499198333390848), bio: "we are anonymous Cambodia ~ ./H3C4KEDZ," with 2 followers.
     
-    ![image.png](/assets/img/osint/image.webp){: width="1600" height="828" loading="lazy" decoding="async"}
+    ![X profile H3C4KEDZ BRO, bio We are anonymous Cambodia, joined March 2025, 2 followers](/assets/img/osint/image.webp){: width="1600" height="828" loading="lazy" decoding="async"}
     
     - @h3c4kedzsec (1 follower).
     
-    ![image](/assets/img/osint/image-1.webp){: width="1600" height="826" loading="lazy" decoding="async"}
+    ![X profile H3C4KEDZ HACKER, joined June 2025, reposting a claim of breaching Thailand's Office of National Water Resources](/assets/img/osint/image-1.webp){: width="1600" height="826" loading="lazy" decoding="async"}
     
     - @hecknood (bio: "WE ARE H3C4KEDZ," 7 followers).
     
-    ![image](/assets/img/osint/image-2.webp){: width="1600" height="827" loading="lazy" decoding="async"}
+    ![X profile H3C4KEDZ, bio WE ARE H3C4KEDZ, reposting a claim that it breached Thailand's National Assembly website](/assets/img/osint/image-2.webp){: width="1600" height="827" loading="lazy" decoding="async"}
     
     - These accounts reinforce the group’s Anonymous Cambodia affiliation and focus on Thai targets.
 - **Telegram**: The "We_H3c4kedz1" channel shows a history of bans, with a new channel established after the old one was banned on July 5, 2025 (message_id: 3). Recent posts include operational updates and a mention of a TikTok ban on August 13, 2025 (message_id: 673).
 
-![image](/assets/img/osint/image-3.webp){: width="1600" height="925" loading="lazy" decoding="async"}
+![H3C4KEDZ Telegram channel recreated on 5 July 2025 after a ban, with a post claiming a 1.5TB breach of Mahidol University](/assets/img/osint/image-3.webp){: width="1600" height="925" loading="lazy" decoding="async"}
 
-![image](/assets/img/osint/image-4.webp){: width="1600" height="865" loading="lazy" decoding="async"}
+![H3C4KEDZ Telegram channel posts, including a note that their TikTok was banned](/assets/img/osint/image-4.webp){: width="1600" height="865" loading="lazy" decoding="async"}
 
 - **GitHub**: github.com/H3c4kedz hosts repositories with DDoS tools (Ddos, DDOSV1, GhostDDOSV2), dirsearch (directory enumeration), and SQL-INJECTION scripts, indicating technical capabilities.
     
-    ![Github 1.png](/assets/img/osint/afa7a562-d60c-4451-b2c6-380abc40c30b.webp){: width="1556" height="992" loading="lazy" decoding="async"}
+    ![GitHub profile H3C4KEDZ PRO linking to several Telegram channels, with a Developer and Cyber Expert readme](/assets/img/osint/afa7a562-d60c-4451-b2c6-380abc40c30b.webp){: width="1556" height="992" loading="lazy" decoding="async"}
     
 
-![Github 2.png](/assets/img/osint/610d6e7c-3014-492a-a392-51287d3fa697.webp){: width="987" height="948" loading="lazy" decoding="async"}
+![H3C4KEDZ GitHub repositories: Ddos, DDOSV1, GhostDDOSV2, dirsearch and SQL-INJECTION](/assets/img/osint/610d6e7c-3014-492a-a392-51287d3fa697.webp){: width="987" height="948" loading="lazy" decoding="async"}
 
 ### Activities and Operations
 
@@ -77,7 +77,7 @@ H3C4KEDZ employs a range of cyber tactics, as evidenced by both stealth mole too
 
 - **Major Breach - Mahidol University**:
 
-![image.png](/assets/img/osint/fb4268bc-5e5b-44d1-b69d-12f387e5472f.webp){: width="487" height="956" loading="lazy" decoding="async"}
+![H3C4KEDZ Telegram post claiming over 1.5TB exfiltrated from Mahidol University, with Photos.zip and Documents.zip attached](/assets/img/osint/fb4268bc-5e5b-44d1-b69d-12f387e5472f.webp){: width="487" height="956" loading="lazy" decoding="async"}
 
 - **Date**: July 7, 2025 (message_id: 40).
 - **Details**: The group breached Mahidol University, a prestigious Thai institution, exfiltrating over 1.5 TB of critical data. This included student records, internal emails, research documents, financial data, and server configurations. The Telegram post described the university as a "leading institution in research, medicine, and education," highlighting the breach’s significance. Evidence was shared via a Photos.zip file.
@@ -87,7 +87,7 @@ H3C4KEDZ employs a range of cyber tactics, as evidenced by both stealth mole too
     - **Details**: Multiple photo posts (e.g., photo_2025-08-12_23-55-54.jpg) suggest continued activity, possibly documenting new attacks or proofs. A post on August 12, 2025 (message_id: 670) states "Start...!", indicating an ongoing or planned operation.
     - **Additional Evidence**: The stealth mole tool links H3C4KEDZ to awgateasean.doae.go.th (July 11, 2025), a Thai agricultural site, suggesting additional targeting of governmental systems.
     
-    ![image](/assets/img/osint/image-5.webp){: width="720" height="871" loading="lazy" decoding="async"}
+    ![H3C4KEDZ blog post titled Holding Government Passport, published 12 August 2025, with seven screenshot thumbnails of documents](/assets/img/osint/image-5.webp){: width="720" height="871" loading="lazy" decoding="async"}
     
 - **Platform Bans**:
     - **Date**: August 13, 2025 (message_id: 673).
@@ -96,10 +96,10 @@ H3C4KEDZ employs a range of cyber tactics, as evidenced by both stealth mole too
 - **Historical Context**:
     - Stealth mole data connects H3C4KEDZ to prior attacks on Thai police sites (e.g., wp-login.php exploits) and leaks (e.g., bd.0510), with media timestamps (e.g., 2025-01-17 20:54.35) showing long-term engagement.
     
-    ![image](/assets/img/osint/image-6.webp){: width="1600" height="883" loading="lazy" decoding="async"}
+    ![StealthMole link graph tying H3C4KEDZ to a Thai police training subdomain, a GitHub account, leaked wp-admin files and a Thailand node](/assets/img/osint/image-6.webp){: width="1600" height="883" loading="lazy" decoding="async"}
     
 
-![image](/assets/img/osint/image-7.webp){: width="403" height="1010" loading="lazy" decoding="async"}
+![Forwarded H3C4KEDZ post announcing the defacement of a Thai police training site, signed by several allied crews](/assets/img/osint/image-7.webp){: width="403" height="1010" loading="lazy" decoding="async"}
 
 ## **Attack Methods & Techniques**
 
