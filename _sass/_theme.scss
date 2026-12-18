@@ -84,6 +84,12 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   font-family: "JetBrains Mono", monospace;
 }
 .skip-link:focus { left: 0; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.search-input-row:focus-within { outline: 2px solid var(--accent); outline-offset: -2px; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
 
 .brand-prompt { color: var(--accent); font-family: "JetBrains Mono", monospace; }
 
@@ -286,7 +292,7 @@ html[data-theme="light"] .ic-moon { display: none; }
 .post-content h2::before { content: "## "; color: var(--accent); opacity: .8; }
 .post-content h3 { font-size: 1.15rem; }
 .post-content h3::before { content: "### "; color: var(--accent); opacity: .6; }
-.post-content img { max-width: 100%; border-radius: 10px; border: 1px solid var(--border); }
+.post-content img { max-width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--border); }
 .post-content blockquote {
   margin: 1.5rem 0; padding: .75rem 1.25rem;
   border-left: 3px solid var(--accent); background: var(--accent-dim);

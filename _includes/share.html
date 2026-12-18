@@ -1,6 +1,6 @@
 {% assign share_url = page.url | absolute_url | url_encode %}
 {% assign share_title = page.title | url_encode %}
-<div class="share" aria-label="Share this post">
+<div class="share" role="group" aria-label="Share this post">
   <span class="share-label">share:</span>
   <a rel="noopener" target="_blank" href="https://x.com/intent/tweet?text={{ share_title }}&url={{ share_url }}">x</a>
   <a rel="noopener" target="_blank" href="https://www.linkedin.com/sharing/share-offsite/?url={{ share_url }}">linkedin</a>

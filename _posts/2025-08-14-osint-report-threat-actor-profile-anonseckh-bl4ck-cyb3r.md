@@ -17,21 +17,21 @@ AnonSecKH, operating under aliases such as ANON-KH and Bl4ckCyb3r, is a politica
 1. **Distributed Denial of Service (DDoS) Attacks**:
     - AnonSecKH has conducted DDoS attacks to disrupt the services of Thai entities, including the Office of the Education Council, Consumer Protection Board, King Power International Group, AUCT Corporation, and various ministries (e.g., Health, Interior, Agriculture, Higher Education, Tourism, and Sports). Links to check-host.net downtime reports (e.g., https://check-host.net/check-report/2ba1bfbfk670) confirm service unavailability.
     
-    ![image](/assets/img/osint/anonseckh-bl4ck-cyb3r/image.png)
+    ![image](/assets/img/osint/anonseckh-bl4ck-cyb3r/image.webp){: width="1588" height="1011" loading="lazy" decoding="async"}
     
 2. **Data Leaks and Exposure**:
     - The group has leaked sensitive data, such as lists of eligible countries/territories for Thailand’s Annual International Training Course (AITC) 2023–2025 and military-related documents (e.g., Thai army ranks in vocab_soldier.pdf). This includes PDFs and CSV files (e.g., db6d6cc2-6a34-4aa5-b0e4-c7f7afe54f7b.csv), indicating access to administrative and military databases.
     
-    ![image](/assets/img/osint/anonseckh-bl4ck-cyb3r/image-1.png)
+    ![image](/assets/img/osint/anonseckh-bl4ck-cyb3r/image-1.webp){: width="1589" height="969" loading="lazy" decoding="async"}
     
 3. **Defacement and Propaganda**:
     - Website defacements and propaganda dissemination are key tactics, with messages urging supporters to share attack claims (e.g., https://t.me/addlist/iglFGIJ-jJE1Njk9). Hashtags like #OpThailand2025 highlight their political motivation.
 
 ## Compromised Systems and Data
 
-![image](/assets/img/osint/anonseckh-bl4ck-cyb3r/image-2.png)
+![image](/assets/img/osint/anonseckh-bl4ck-cyb3r/image-2.webp){: width="1072" height="679" loading="lazy" decoding="async"}
 
-![image](/assets/img/osint/anonseckh-bl4ck-cyb3r/image-3.png)
+![image](/assets/img/osint/anonseckh-bl4ck-cyb3r/image-3.webp){: width="1590" height="966" loading="lazy" decoding="async"}
 
 - **Thai Government and Military Targets**:
     - Attacks focus on Thai ministries and military infrastructure, with leaked data suggesting breaches into official systems managing training programs and ranks.
@@ -40,7 +40,7 @@ AnonSecKH, operating under aliases such as ANON-KH and Bl4ckCyb3r, is a politica
 - **Email and Contact Lists**:
     - The 658a5a86a111a000aa48aa7781ad07512f0d2fc6621b97e03a4dbabf76c71656.txt file contains a large dataset of email addresses and IPs, likely harvested through phishing or system compromises, supporting their reconnaissance efforts.
     
-    ![Email](/assets/img/osint/anonseckh-bl4ck-cyb3r/Email.png)
+    ![Email](/assets/img/osint/anonseckh-bl4ck-cyb3r/Email.webp){: width="1600" height="828" loading="lazy" decoding="async"}
     
 
 ## Methods of Intrusion
@@ -50,12 +50,12 @@ AnonSecKH, operating under aliases such as ANON-KH and Bl4ckCyb3r, is a politica
 2. **Data Exfiltration**: 
     - Extraction of structured data of the 👿National Intelligence Agency (NIA) - Thailand.
     
-    ![image](/assets/img/osint/anonseckh-bl4ck-cyb3r/image-4.png)
+    ![image](/assets/img/osint/anonseckh-bl4ck-cyb3r/image-4.webp){: width="1280" height="390" loading="lazy" decoding="async"}
     
 3. **Social Media and Telegram Coordination**:
     - The group leverages Telegram and Twitter for real-time updates, alliance building, and propaganda, using handles like anon_kh89.
     
-    ![image](/assets/img/osint/anonseckh-bl4ck-cyb3r/image-5.png)
+    ![image](/assets/img/osint/anonseckh-bl4ck-cyb3r/image-5.webp){: width="1009" height="784" loading="lazy" decoding="async"}
     
 
 ## Network and Affiliations
@@ -65,7 +65,7 @@ AnonSecKH, operating under aliases such as ANON-KH and Bl4ckCyb3r, is a politica
 - **Stealth Mole Analysis**:
     - Network maps show connections to Telegram messages, media, and external links (e.g., https://twitter.com/kh872), indicating a decentralized yet interconnected structure.
     
-    ![image](/assets/img/osint/anonseckh-bl4ck-cyb3r/image-6.png)
+    ![image](/assets/img/osint/anonseckh-bl4ck-cyb3r/image-6.webp){: width="1298" height="924" loading="lazy" decoding="async"}
     
 
 ## Timeline of Activities

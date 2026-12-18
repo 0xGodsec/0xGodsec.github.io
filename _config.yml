@@ -58,9 +58,17 @@ sass:
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
+  - jekyll-feed
   - jekyll-paginate
 
+feed:
+  path: feed.xml
+
 defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/img/og-default.png   # social preview fallback; a post's own image: wins
   - scope:
       path: ""
       type: "posts"

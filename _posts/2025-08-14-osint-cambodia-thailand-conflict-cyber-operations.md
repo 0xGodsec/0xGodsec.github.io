@@ -27,7 +27,7 @@ The 2025 Cambodia–Thailand border conflict represents a significant escalation
 
 The conflict stems from century-old territorial disputes rooted in the **Franco-Siamese Treaty of 1904** and subsequent 1907 modifications, which established ambiguous border demarcations between Thailand and French Indochina (including Cambodia). The **International Court of Justice (ICJ) ruling in 1962** awarded the **Preah Vihear Temple** to Cambodia but left the surrounding territorial sovereignty unresolved. ([https://www.britannica.com/event/Thailand-Cambodia-Conflict](https://www.britannica.com/event/Thailand-Cambodia-Conflict))
 
-![Preah-vihear temple](/assets/img/osint/cambodia-thailand-conflict/Preah-vihear_temple.webp)
+![Preah-vihear temple](/assets/img/osint/cambodia-thailand-conflict/Preah-vihear_temple.webp){: width="1050" height="750" loading="lazy" decoding="async"}
 
 ## Immediate Triggers and Escalation
 
@@ -63,7 +63,7 @@ The conflict stems from century-old territorial disputes rooted in the **Franco
 
 In mid-2025, Cambodia-based hacktivist groups executed a highly coordinated campaign of cyberattacks against key Thai government institutions and critical infrastructure. Evidence from Telegram channel data, cyber intelligence, and independent articles shows actors such as BL4CK CYB3R, ANONSEC-KH, H3C4KEDZ, NXBBSEC, KolzSec, and NullSec Philippines (and alliances with others) were responsible for substantial service disruptions, data exfiltration, and strategic data destruction. These attacks were portrayed as digital retaliation following a border incident and political disputes.
 
-![Untitled design (1)](/assets/img/osint/cambodia-thailand-conflict/Untitled_design_1.png)
+![Untitled design (1)](/assets/img/osint/cambodia-thailand-conflict/Untitled_design_1.webp){: width="1352" height="1080" loading="lazy" decoding="async"}
 
 ## Major Cyber Incidents and Attacks
 
@@ -117,7 +117,7 @@ In mid-2025, Cambodia-based hacktivist groups executed a highly coordinated camp
 
 H3C4KEDZ, also referenced as "H3c4kedz Telegram Channel" in Telegram data, is a Cambodian hacktivist group with a strong presence in the cyber conflict against Thailand. The group’s activities are centered around retaliatory operations tied to the Cambodia-Thailand border dispute, with a focus on high-impact breaches and data exfiltration. Stealth mole tool graphs highlight connections to Thai police URLs (e.g., `s*******ing.bop.police.go.th`), GitHub repositories (`github.com/H3*****`), and the Thailand flag (TH), indicating targeted attacks. The Telegram channel "H3c4kedz Telegram Channel" (sender_id: -1002888167044) serves as a primary communication hub, with posts dating from July 5, 2025, to August 13, 2025.
 
-![Untitled design](/assets/img/osint/cambodia-thailand-conflict/Untitled_design.png)
+![Untitled design](/assets/img/osint/cambodia-thailand-conflict/Untitled_design.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
 ## Methodology
 
@@ -131,29 +131,29 @@ H3C4KEDZ, also referenced as "H3c4kedz Telegram Channel" in Telegram data, is a 
 - **X Accounts**:
     - `@H3*****Z` (ID: 1901499198333390848), bio: "we are anonymous Cambodia ~ ./H3C4KEDZ," with 2 followers.
     
-    ![image](/assets/img/osint/cambodia-thailand-conflict/image.png)
+    ![image](/assets/img/osint/cambodia-thailand-conflict/image.webp){: width="1600" height="828" loading="lazy" decoding="async"}
     
     - `@h3*****zsec` (1 follower).
     
-    ![image](/assets/img/osint/cambodia-thailand-conflict/image-1.png)
+    ![image](/assets/img/osint/cambodia-thailand-conflict/image-1.webp){: width="1600" height="826" loading="lazy" decoding="async"}
     
     - `@h******d` (bio: "WE ARE H3C4KEDZ," 7 followers).
     
-    ![image](/assets/img/osint/cambodia-thailand-conflict/image-2.png)
+    ![image](/assets/img/osint/cambodia-thailand-conflict/image-2.webp){: width="1600" height="827" loading="lazy" decoding="async"}
     
     - These accounts reinforce the group’s Anonymous Cambodia affiliation and focus on Thai targets.
 - **Telegram**: The "H3c4kedz" channel shows a history of bans, with a new channel established after the old one was banned on July 5, 2025 (message_id: 3). Recent posts include operational updates and a mention of a TikTok ban on August 13, 2025 (message_id: 673).
 
-![image](/assets/img/osint/cambodia-thailand-conflict/image-3.png)
+![image](/assets/img/osint/cambodia-thailand-conflict/image-3.webp){: width="1600" height="925" loading="lazy" decoding="async"}
 
-![image](/assets/img/osint/cambodia-thailand-conflict/image-4.png)
+![image](/assets/img/osint/cambodia-thailand-conflict/image-4.webp){: width="1600" height="865" loading="lazy" decoding="async"}
 
 - **GitHub**: `github.com/H3*****` hosts repositories with DDoS tools (Ddos, DDOSV1, GhostDDOSV2), dirsearch (directory enumeration), and SQL-INJECTION scripts, indicating technical capabilities.
     
-    ![Github 1](/assets/img/osint/cambodia-thailand-conflict/afa7a562-d60c-4451-b2c6-380abc40c30b.png)
+    ![Github 1](/assets/img/osint/cambodia-thailand-conflict/afa7a562-d60c-4451-b2c6-380abc40c30b.webp){: width="1556" height="992" loading="lazy" decoding="async"}
     
 
-![Github 2](/assets/img/osint/cambodia-thailand-conflict/610d6e7c-3014-492a-a392-51287d3fa697.png)
+![Github 2](/assets/img/osint/cambodia-thailand-conflict/610d6e7c-3014-492a-a392-51287d3fa697.webp){: width="987" height="948" loading="lazy" decoding="async"}
 
 ### Activities and Operations
 
@@ -161,7 +161,7 @@ H3C4KEDZ employs a range of cyber tactics, as evidenced by both stealth mole too
 
 - **Major Breach - Mahidol University**:
 
-![image](/assets/img/osint/cambodia-thailand-conflict/fb4268bc-5e5b-44d1-b69d-12f387e5472f.png)
+![image](/assets/img/osint/cambodia-thailand-conflict/fb4268bc-5e5b-44d1-b69d-12f387e5472f.webp){: width="487" height="956" loading="lazy" decoding="async"}
 
 - **Date**: July 7, 2025 (message_id: 40).
 - **Details**: The group breached Mahidol University, a prestigious Thai institution, exfiltrating over 1.5 TB of critical data. This included student records, internal emails, research documents, financial data, and server configurations. The Telegram post described the university as a "leading institution in research, medicine, and education," highlighting the breach’s significance. Evidence was shared via a Photos.zip file.
@@ -171,7 +171,7 @@ H3C4KEDZ employs a range of cyber tactics, as evidenced by both stealth mole too
     - **Details**: Multiple photo posts (e.g., photo_2025-08-12_23-55-54.jpg) suggest continued activity, possibly documenting new attacks or proofs. A post on August 12, 2025 (message_id: 670) states "Start...!", indicating an ongoing or planned operation.
     - **Additional Evidence**: The stealth mole tool links H3C4KEDZ to awgateasean.doae.go.th (July 11, 2025), a Thai agricultural site, suggesting additional targeting of governmental systems.
     
-    ![image](/assets/img/osint/cambodia-thailand-conflict/image-5.png)
+    ![image](/assets/img/osint/cambodia-thailand-conflict/image-5.webp){: width="720" height="871" loading="lazy" decoding="async"}
     
 - **Platform Bans**:
     - **Date**: August 13, 2025 (message_id: 673).
@@ -180,10 +180,10 @@ H3C4KEDZ employs a range of cyber tactics, as evidenced by both stealth mole too
 - **Historical Context**:
     - Stealth mole data connects H3C4KEDZ to prior attacks on Thai police sites (e.g., wp-login.php exploits) and leaks (e.g., bd.0510), with media timestamps (e.g., 2025-01-17 20:54.35) showing long-term engagement.
     
-    ![image](/assets/img/osint/cambodia-thailand-conflict/image-6.png)
+    ![image](/assets/img/osint/cambodia-thailand-conflict/image-6.webp){: width="1600" height="883" loading="lazy" decoding="async"}
     
 
-![image](/assets/img/osint/cambodia-thailand-conflict/image-7.png)
+![image](/assets/img/osint/cambodia-thailand-conflict/image-7.webp){: width="403" height="1010" loading="lazy" decoding="async"}
 
 ### Tools and Techniques
 
@@ -262,21 +262,21 @@ AnonSecKH, operating under aliases such as ANON-KH and Bl4ckCyb3r, is a politica
 1. **Distributed Denial of Service (DDoS) Attacks**:
     - AnonSecKH has conducted DDoS attacks to disrupt the services of Thai entities, including the Office of the Education Council, Consumer Protection Board, King Power International Group, AUCT Corporation, and various ministries (e.g., Health, Interior, Agriculture, Higher Education, Tourism, and Sports). Links to check-host.net downtime reports (e.g., `https://check-host.net/check-report/2ba*******670`Confirm service unavailability.
     
-    ![image](/assets/img/osint/cambodia-thailand-conflict/image-8.png)
+    ![image](/assets/img/osint/cambodia-thailand-conflict/image-8.webp){: width="1588" height="1011" loading="lazy" decoding="async"}
     
 2. **Data Leaks and Exposure**:
     - The group has leaked sensitive data, such as lists of eligible countries/territories for Thailand’s Annual International Training Course (AITC) 2023–2025 and military-related documents (e.g., Thai army ranks in vocab_soldier.pdf). This includes PDFs and CSV files (e.g., db6d6cc2-6a34-4aa5-b0e4-c7f7afe54f7b.csv), indicating access to administrative and military databases.
     
-    ![image](/assets/img/osint/cambodia-thailand-conflict/image-9.png)
+    ![image](/assets/img/osint/cambodia-thailand-conflict/image-9.webp){: width="1589" height="969" loading="lazy" decoding="async"}
     
 3. **Defacement and Propaganda**:
     - Website defacements and propaganda dissemination are key tactics, with messages urging supporters to share attack claims (e.g., `https://t.me/addlist/ig*********jk9`). Hashtags like `#OpThailand2025` highlight their political motivation.
 
 ## Compromised Systems and Data
 
-![image](/assets/img/osint/cambodia-thailand-conflict/image-10.png)
+![image](/assets/img/osint/cambodia-thailand-conflict/image-10.webp){: width="1072" height="679" loading="lazy" decoding="async"}
 
-![image](/assets/img/osint/cambodia-thailand-conflict/image-11.png)
+![image](/assets/img/osint/cambodia-thailand-conflict/image-11.webp){: width="1590" height="966" loading="lazy" decoding="async"}
 
 - **Thai Government and Military Targets**:
     - Attacks focus on Thai ministries and military infrastructure, with leaked data suggesting breaches into official systems managing training programs and ranks.
@@ -285,7 +285,7 @@ AnonSecKH, operating under aliases such as ANON-KH and Bl4ckCyb3r, is a politica
 - **Email and Contact Lists**:
     - The `658a**************************************4dbabf76c71656.txt`  file contains a large dataset of email addresses and IPs, likely harvested through phishing or system compromises, supporting their reconnaissance efforts.
     
-    ![Email](/assets/img/osint/cambodia-thailand-conflict/Email.png)
+    ![Email](/assets/img/osint/cambodia-thailand-conflict/Email.webp){: width="1600" height="828" loading="lazy" decoding="async"}
     
 
 ## Methods of Intrusion
@@ -295,12 +295,12 @@ AnonSecKH, operating under aliases such as ANON-KH and Bl4ckCyb3r, is a politica
 2. **Data Exfiltration**: 
     - Extraction of structured data of the 👿National Intelligence Agency (NIA) - Thailand.
     
-    ![image](/assets/img/osint/cambodia-thailand-conflict/image-12.png)
+    ![image](/assets/img/osint/cambodia-thailand-conflict/image-12.webp){: width="1280" height="390" loading="lazy" decoding="async"}
     
 3. **Social Media and Telegram Coordination**:
     - The group leverages Telegram and Twitter for real-time updates, alliance building, and propaganda, using handles like anon_kh89.
     
-    ![image](/assets/img/osint/cambodia-thailand-conflict/image-13.png)
+    ![image](/assets/img/osint/cambodia-thailand-conflict/image-13.webp){: width="1009" height="784" loading="lazy" decoding="async"}
     
 
 ## Network and Affiliations
@@ -310,7 +310,7 @@ AnonSecKH, operating under aliases such as ANON-KH and Bl4ckCyb3r, is a politica
 - **Stealth Mole Analysis**:
     - Network maps show connections to Telegram messages, media, and external links (e.g., `https://twitter.com/****2`), indicating a decentralized yet interconnected structure.
     
-    ![image](/assets/img/osint/cambodia-thailand-conflict/image-14.png)
+    ![image](/assets/img/osint/cambodia-thailand-conflict/image-14.webp){: width="1298" height="924" loading="lazy" decoding="async"}
     
 
 ## Timeline of Activities
@@ -336,23 +336,23 @@ NXBBSEC appears to be a hacking group or collective with a significant presence 
 1. **DDoS Attacks**:
     - NXBBSEC has conducted massive DDoS attacks, targeting Thai infrastructure such as the Electronic Resources and E-Resource Centre at Chulalongkorn University, PTT Public Company, and Quality Express Company. These attacks aim to disrupt online services, as evidenced by links to check-host.net reports showing site downtimes.
     
-    ![image](/assets/img/osint/cambodia-thailand-conflict/image-15.png)
+    ![image](/assets/img/osint/cambodia-thailand-conflict/image-15.webp){: width="451" height="692" loading="lazy" decoding="async"}
     
     - Example: Messages from June 26, 2025, detail DDoS operations under hashtags like `#OpGarudaAshes` and `#OpThailand`.
 2. **Data Leaks**:
     - The group has leaked sensitive data, including a ZIP file named `763caa550916cdce55c8dfd172c9791d67997b242039bb6f880cadb2fca` containing compromised data, leaked on August 13, 2025.
     
-    ![image](/assets/img/osint/cambodia-thailand-conflict/image-16.png)
+    ![image](/assets/img/osint/cambodia-thailand-conflict/image-16.webp){: width="1121" height="958" loading="lazy" decoding="async"}
     
     - Another leak includes login credentials for the Police Road Safety - Thailand system, with a username (3501900481464) and password (1464) shared publicly.
 3. **System Exploitation**:
 - NXBBSEC claims to have compromised various systems, with evidence of targeting Thai governmental and institutional entities. Specific instances include the leakage of login credentials for the Police Road Safety - Thailand system on June 26, 2025, suggesting unauthorized access. Additionally, a document leak from `k*s.p**g-obec.go.th` on August 6, 2025, indicates potential exploitation of educational or governmental systems in Thailand.
     
-    ![image](/assets/img/osint/cambodia-thailand-conflict/image-17.png)
+    ![image](/assets/img/osint/cambodia-thailand-conflict/image-17.webp){: width="495" height="954" loading="lazy" decoding="async"}
     
 - The group also mentions ongoing operations against Cambodian systems, as seen in a Khmer-language message on August 13, 2025, ("❗️ចោសៀមពទ្ធ័លួស ដាក់កង់ឡានយកផ្ទះ ពលរដ្ឋខ្មែរ 13/8/2025"), which translates to "Siam police are putting car tires to take the house of Khmer citizens 13/8/2025," hinting at cyber activities tied to border tensions.
 
-![image](/assets/img/osint/cambodia-thailand-conflict/image-18.png)
+![image](/assets/img/osint/cambodia-thailand-conflict/image-18.webp){: width="449" height="964" loading="lazy" decoding="async"}
 
 - Methods likely involve credential harvesting and exploitation of system vulnerabilities, though specific success rates remain unverified in the provided data.
 
@@ -368,7 +368,7 @@ NXBBSEC appears to be a hacking group or collective with a significant presence 
 - **Cambodia Targets**:
     - Mentions of operations against Cambodian systems, including the Ministry, under `#OpThailand` and `#AnonSecKH` hashtags.
     
-    ![image](/assets/img/osint/cambodia-thailand-conflict/image-19.png)
+    ![image](/assets/img/osint/cambodia-thailand-conflict/image-19.webp){: width="461" height="960" loading="lazy" decoding="async"}
     
     - A message from August 13, 2025, describes a border incident involving Cambodian citizens, possibly linked to cyber activities.
 - **Data Types**:
@@ -395,21 +395,21 @@ NXBBSEC appears to be a hacking group or collective with a significant presence 
 
 - **Leadership**: A member named SAZZ claims to be the true owner and operator, as per an announcement on August 13, 2025.
     
-    ![X](/assets/img/osint/cambodia-thailand-conflict/X.png)
+    ![X](/assets/img/osint/cambodia-thailand-conflict/X.webp){: width="1600" height="826" loading="lazy" decoding="async"}
     
 - **Affiliations**: Denies being part of Black CYB3R but acknowledges an alliance with AnonSecKH/NXBBSEC. The group operates independently but collaborates with allied teams.
 - **Membership**: The Telegram channel has 790 members, with active engagement from users like "JACKTHERIPPER" and "Bak1s".
 - **X Presence**: Accounts like `@NXBBSECHACKER` and `@NXBBSEC` show suspension or leadership claims, with posts detailing operations and announcements.
 
-![Screenshot 2025-08-13 223945](/assets/img/osint/cambodia-thailand-conflict/Screenshot_2025-08-13_223945.png)
+![Screenshot 2025-08-13 223945](/assets/img/osint/cambodia-thailand-conflict/Screenshot_2025-08-13_223945.webp){: width="1600" height="826" loading="lazy" decoding="async"}
 
-![X 2](/assets/img/osint/cambodia-thailand-conflict/X_2.png)
+![X 2](/assets/img/osint/cambodia-thailand-conflict/X_2.webp){: width="1600" height="826" loading="lazy" decoding="async"}
 
 ## Observations
 
 - The group uses a mix of offensive cyber tactics (DDoS, exploitation) and propaganda (misinformation correction, public shaming).
 
-![image](/assets/img/osint/cambodia-thailand-conflict/image-20.jpg)
+![image](/assets/img/osint/cambodia-thailand-conflict/image-20.webp){: width="1080" height="1078" loading="lazy" decoding="async"}
 
 - Their operations are well-documented on Telegram and X, suggesting a strategy to gain notoriety.
 - The focus on Thailand and Cambodia may be geopolitically motivated.
@@ -419,21 +419,21 @@ NXBBSEC appears to be a hacking group or collective with a significant presence 
 
 KOLzSec, identified as a hacktivist group, appears to be actively engaged in cyber operations targeting governmental and institutional websites, primarily in Thailand. The group operates under the handle "`@KOLzSec`" and is associated with other hacking collectives such as `#NXBBSEC`, `#AnonSecKH`, `#blackcyber`, and `#NullSec Philippines`. The data suggests a coordinated effort to conduct defacements, Distributed Denial of Service (#DDoS) attacks, and possibly data breaches, with a focus on promoting justice-related narratives, particularly concerning Cambodia.
 
-![image](/assets/img/osint/cambodia-thailand-conflict/image-21.png)
+![image](/assets/img/osint/cambodia-thailand-conflict/image-21.webp){: width="1251" height="909" loading="lazy" decoding="async"}
 
 ## Key Findings
 
 ### Types of Attacks
 
-![image](/assets/img/osint/cambodia-thailand-conflict/image-22.png)
+![image](/assets/img/osint/cambodia-thailand-conflict/image-22.webp){: width="1587" height="1010" loading="lazy" decoding="async"}
 
 - **Website Defacement (`Lei$`)**: Multiple instances of website defacement are reported, where the group alters the content of targeted sites to display their messages or logos. Examples include the Chiang Mai Provincial Administrative Organization site and over 100 Thai government sites.
 
-![image](/assets/img/osint/cambodia-thailand-conflict/image-23.png)
+![image](/assets/img/osint/cambodia-thailand-conflict/image-23.webp){: width="700" height="337" loading="lazy" decoding="async"}
 
 - **DDoS Attacks**: Evidence of DDoS attacks is present, notably the takedown of the National Broadcasting and Telecommunications Commission (NBTC) of Thailand has been down, with check-host.net reports confirming downtime.
 
-![image](/assets/img/osint/cambodia-thailand-conflict/image-24.png)
+![image](/assets/img/osint/cambodia-thailand-conflict/image-24.webp){: width="1233" height="865" loading="lazy" decoding="async"}
 
 - **Potential Data Breaches**: References to "proofs" and "check" links suggest that the group may have accessed and exfiltrated data, though specific details on breached data are not fully disclosed in the provided messages.
 
@@ -454,7 +454,7 @@ KOLzSec, identified as a hacktivist group, appears to be actively engaged in cyb
 - **DDoS Campaigns**: Utilization of botnets or coordinated traffic to overwhelm target servers, as seen with the Ministry of Defense and official Thailand site takedowns.
 - **Proof of Concept**: Links to check-host.net reports (e.g., https://check-host.net/check-report/2b9e3f11k45b) are provided to verify downtime or defacement, suggesting a methodical approach to document their attacks.
 
-![image](/assets/img/osint/cambodia-thailand-conflict/image-25.png)
+![image](/assets/img/osint/cambodia-thailand-conflict/image-25.webp){: width="1280" height="649" loading="lazy" decoding="async"}
 
 - **Collaboration**: Mentions of #NullSec Philippines and #JusticeforCambodia indicate possible collaboration with other hacktivist groups, potentially sharing tools or resources.
 
@@ -463,7 +463,7 @@ KOLzSec, identified as a hacktivist group, appears to be actively engaged in cyb
 - **2023-10-30**: Initial channel activity recorded.
 - **2025-06-26**: Active messaging begins with a challenge ("If u wanna fight let's fight bro") and initial target (`https://check-host.net/check-report/287*********d4`).
 
-![image](/assets/img/osint/cambodia-thailand-conflict/image-26.jpg)
+![image](/assets/img/osint/cambodia-thailand-conflict/image-26.webp){: width="1280" height="839" loading="lazy" decoding="async"}
 
 - **2025-06-27 to 2025-06-28**: Escalation with multiple targets, including banks and provincial organizations, accompanied by photo evidence.
 - **2025-08-08 to 2025-08-12**: Peak activity with claims of defacing 100+ sites, targeting high-profile entities like the Ministry of Defense, and DDoS attacks, with a member "Lei$" taking credit.
@@ -473,7 +473,7 @@ KOLzSec, identified as a hacktivist group, appears to be actively engaged in cyb
 - The group’s actions are framed around retaliatory or justice-driven motives, with hashtags like #JusticeforCambodia, `#ThailandStartedTheWar`, and `#OpThailand` suggesting a geopolitical conflict, possibly related to Cambodia-Thailand relations.
 - Poetic messages (e.g., `"Tides of Justice"`) and calls for action indicate a propagandistic element to their operations.
 
-![image](/assets/img/osint/cambodia-thailand-conflict/image-27.png)
+![image](/assets/img/osint/cambodia-thailand-conflict/image-27.webp){: width="1586" height="1006" loading="lazy" decoding="async"}
 
 ### Tools and Techniques
 
@@ -487,7 +487,7 @@ KOLzSec, identified as a hacktivist group, appears to be actively engaged in cyb
 - **Affiliated Groups**: Links to #AnonSecKH, #NXBBSEC, and #NullSec Philippines suggest a broader network of hacktivists.
 - **Social Media Presence**: Active on X under @KOLzSec
     
-    ![X](/assets/img/osint/cambodia-thailand-conflict/X-1.png)
+    ![X](/assets/img/osint/cambodia-thailand-conflict/X-1.webp){: width="1600" height="825" loading="lazy" decoding="async"}
     
 
 ## Recommendations
@@ -514,25 +514,25 @@ KOLzSec is a sophisticated hacktivist group with a clear focus on defacing and d
 1. DDOS Attack:
     - Downed https://www.tnnthailand.com/ on August 4, 2025, with a report at https://check-host.net/check-report/2b0f9647k12f.
     
-    ![image](/assets/img/osint/cambodia-thailand-conflict/image-28.png)
+    ![image](/assets/img/osint/cambodia-thailand-conflict/image-28.webp){: width="1584" height="967" loading="lazy" decoding="async"}
     
     - Zone-XSEC records 11 total defacements, including homepages.
     
-    ![zone-xsec](/assets/img/osint/cambodia-thailand-conflict/zone-xsec.png)
+    ![zone-xsec](/assets/img/osint/cambodia-thailand-conflict/zone-xsec.webp){: width="1600" height="572" loading="lazy" decoding="async"}
     
 2. **Data Breaches and Credential Leaks**:
     - The email mneng676@gmail.com appears across multiple compromised data sets (CDS, CB, UB), with passwords like NRSTSEC1285. This suggests a targeted or opportunistic harvesting of credentials.
     - Leaked documents (redcloud.txt, MIXED.txt, 100K CELESTIAL PRIVATE UP FROM LOGS 1.txt, etc.) contain over 100,000 credential pairs, indicating a large-scale data breach operation, potentially involving NRSTSEC or affiliated groups.
     - 93 compromised entries for mneng676@gmail.com, with passwords like nengzin1285, leaked since February 20, 2023.
     
-    ![image](/assets/img/osint/cambodia-thailand-conflict/image-29.png)
+    ![image](/assets/img/osint/cambodia-thailand-conflict/image-29.webp){: width="976" height="942" loading="lazy" decoding="async"}
     
 3. **Social Engineering**:
     - Targeted login pages (e.g., Google, GitHub) and Android URLs suggest phishing campaigns.
         
-        ![image](/assets/img/osint/cambodia-thailand-conflict/image-30.png)
+        ![image](/assets/img/osint/cambodia-thailand-conflict/image-30.webp){: width="1600" height="826" loading="lazy" decoding="async"}
         
-        ![Chatlog profile](/assets/img/osint/cambodia-thailand-conflict/Chatlog_profile.png)
+        ![Chatlog profile](/assets/img/osint/cambodia-thailand-conflict/Chatlog_profile.webp){: width="1600" height="825" loading="lazy" decoding="async"}
         
 
 ## Compromised Systems
@@ -580,9 +580,9 @@ KOLzSec is a sophisticated hacktivist group with a clear focus on defacing and d
 - **DDoS**: Heavy usage of botnets and script-based traffic floods, often coordinated for visibility.
 - **Surveillance System Breach**: Use of default/admin credentials, direct access to CCTV endpoints.
 
-![image](/assets/img/osint/cambodia-thailand-conflict/image-31.png)
+![image](/assets/img/osint/cambodia-thailand-conflict/image-31.webp){: width="820" height="965" loading="lazy" decoding="async"}
 
-![image](/assets/img/osint/cambodia-thailand-conflict/image-32.png)
+![image](/assets/img/osint/cambodia-thailand-conflict/image-32.webp){: width="625" height="1007" loading="lazy" decoding="async"}
 
 ---
 
@@ -590,7 +590,7 @@ KOLzSec is a sophisticated hacktivist group with a clear focus on defacing and d
 
 - **Data Loss**: Cumulative data exfiltration and deletion regularly totaled multiple terabytes; The Office of the Prime Minister alone lost nearly 6TB, ONWR over 11TB, Mahidol 1.5TB, and the Health Ministry 6TB.
 
-![image](/assets/img/osint/cambodia-thailand-conflict/image-33.png)
+![image](/assets/img/osint/cambodia-thailand-conflict/image-33.webp){: width="631" height="1006" loading="lazy" decoding="async"}
 
 - **Operational Disruption**: Major ministries, police, embassies, and customs sites are offline for hours or days, disrupting routine government functions.
 - **Psychological & Strategic Effects**: Defacement of national icons, police and military portals (“Rest in Hell Thai Police”), mass credential dumps, and direct messages challenging sovereignty.

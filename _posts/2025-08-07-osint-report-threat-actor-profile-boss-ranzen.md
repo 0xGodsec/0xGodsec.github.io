@@ -12,11 +12,11 @@ image: /assets/img/osint/boss-ranzen/Ranzen1.png
 
 Boss Ranzen is one of the world’s most prolific web defacers, with more than 13,000+ confirmed website defacements and a longstanding top rank on Zone-Xsec. Operating predominantly under aliases such as Boss Ranzen, RanzenDotID, Ranzenskyi, and possibly Ranzendoll, this actor is strongly tied to Indonesia, as evidenced by a significant focus on regional government and educational targets. Affiliated with the hacking group D704T and possibly EXECUTOR TEAM CYBER, and frequently seen collaborating with other prominent hackers, including XRyukz and N4STAR_1D, Boss Ranzen leverages customized tools (such as the signature “Mini Shell By Boss Ranzen”) alongside social engineering tactics to compromise vulnerable systems. While technically adept, Boss Ranzen’s operations reveal weak OPSEC—persistent use of the same handles and branding aids straightforward attribution. The scale and consistency of their campaigns have resulted in widespread reputational harm and service disruption for institutions across the region.
 
-![Ranzen1.png](/assets/img/osint/boss-ranzen/Ranzen1.png)
+![Ranzen1.png](/assets/img/osint/boss-ranzen/Ranzen1.webp){: width="1600" height="463" loading="lazy" decoding="async"}
 
 ### Total Victims: 29,076
 
-![Untitled design (4).png](/assets/img/osint/boss-ranzen/Untitled_design__4_.png)
+![Untitled design (4).png](/assets/img/osint/boss-ranzen/Untitled_design__4_.webp){: width="931" height="810" loading="lazy" decoding="async"}
 
 ### 1. Identity Profile & Digital Footprint
 
@@ -34,7 +34,7 @@ Boss Ranzen is one of the world’s most prolific web defacers, with more than 1
 - **Collaborators**: XRyukz, N4STAR_1D, Desktop77N3T, Zipers404, Barbarking, Mantoed, CyberPunks, Syntax7, ShuzuID, and others
 - **Consistent Avatar:** Blue power button icon/identicon hash
     
-    ![Boss Ranzen-6.1.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-6.1.png)
+    ![Boss Ranzen-6.1.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-6.1.webp){: width="1600" height="826" loading="lazy" decoding="async"}
     
 
 ## Online Presence
@@ -48,12 +48,12 @@ Boss Ranzen maintains a significant digital footprint, primarily through defacem
 - **Social Media**:
     - A network diagram indicates a connection to a Facebook profile "Renzenskyi" and interactions within the "EXECUTOR TEAM CYBER" group, with messages dated November 6, 2023, welcoming "`RanzendollDtd`" to the telegram group.
         
-        ![Boss Ranzen-8.2.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-8.2.png)
+        ![Boss Ranzen-8.2.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-8.2.webp){: width="1600" height="828" loading="lazy" decoding="async"}
         
 - **Tools**:
     - **Mini Shell By Boss Ranzen**: A web-based file management tool observed in a compromised server directory (/var/www/html/v103), allowing file uploads, deletions, and edits. Files like "index.php" and "composer.json" suggest targeting PHP-based web applications.
         
-        ![FB-2.jpg](/assets/img/osint/boss-ranzen/FB-2.jpg)
+        ![FB-2.jpg](/assets/img/osint/boss-ranzen/FB-2.webp){: width="1130" height="1920" loading="lazy" decoding="async"}
         
 - **GitHub**:
     - Potential association with the "teamcyber-glitch" account (GitHub), which hosts repositories like "EXECUTOR-DDOS" and "SCANNER-WP," indicating involvement in broader cyber activities.
@@ -71,13 +71,13 @@ Using a custom script, I have scraped the data from [https://zone-xsec.com/archi
 
 The following table summarizes key defacement incidents:
 
-![image.png](/assets/img/osint/boss-ranzen/image.png)
+![image.png](/assets/img/osint/boss-ranzen/image.webp){: width="750" height="450" loading="lazy" decoding="async"}
 
 - "Other Defacements" dominate with 10,101 instances, significantly outnumbering the other types.
 - "Special Defacements" (1,546) and "Homepage Defacements" (1,533) are relatively close in count, with "Special Defacements" slightly higher.
 - The total defacement count (12,180) aligns with the aggregated data from earlier sources, indicating consistency.
 
-![chart.png](/assets/img/osint/boss-ranzen/chart.png)
+![chart.png](/assets/img/osint/boss-ranzen/chart.webp){: width="751" height="433" loading="lazy" decoding="async"}
 
 - The data shows a significant spike in June 2025 (93 defacements), likely due to the extensive activity on June 22, 2025, targeting multiple subdomains.
 - Other notable activities include May 2025 (15 defacements) and July 2025 (19 defacements).
@@ -102,7 +102,7 @@ The following table summarizes key defacement incidents:
 
 The investigation into Boss Ranzen was conducted using a combination of open-source intelligence (OSINT) techniques and targeted searches. Below is a detailed account of the steps taken to gather and analyze the information:
 
-![Untitled design (1).png](/assets/img/osint/boss-ranzen/Untitled_design__1_.png)
+![Untitled design (1).png](/assets/img/osint/boss-ranzen/Untitled_design__1_.webp){: width="1600" height="778" loading="lazy" decoding="async"}
 
 ### Step 1: Initial Discovery via Google Dorks
 
@@ -113,27 +113,27 @@ The investigation into Boss Ranzen was conducted using a combination of open-sou
 - **Details**:
     - The Facebook URL directed to the "Jakarta Blackhat" group, where posts by "Renzaskyi" contained URLs of compromised domains and mirror links to hacking archives.
         
-        ![Boss Ranzen-8.2.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-8.2-1.png)
+        ![Boss Ranzen-8.2.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-8.2-1.webp){: width="1600" height="828" loading="lazy" decoding="async"}
         
     - A post dated December 30, 2023, listed URLs such as https://rityyari.co.id/ghoul.php and mirror links to Zone-Xsec (https://zone-xsec.com/archive/attacker/boss-ranzen), HaxorID (https://haxor.id/archive/attacker/Boss-Ranzen), and Zone-H (https://www.zone-h.org/archive/notifier=Boss%20Ranzen).
         
-        ![Boss Ranzen-4.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-4.png)
+        ![Boss Ranzen-4.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-4.webp){: width="1600" height="825" loading="lazy" decoding="async"}
         
     - Another post on December 27, 2023, included URLs ending in /readme.html (e.g., http://centralgroup.id/readme.html) and similar mirror links, indicating defaced pages.
         
-        ![Boss Ranzen-8.1.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-8.1.png)
+        ![Boss Ranzen-8.1.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-8.1.webp){: width="1600" height="827" loading="lazy" decoding="async"}
         
 
 ### Step 2: Searching for Text Files
 
 - **Action**: Conducted a search using the query "Boss Ranzen" filetype: txt.
     
-    ![Boss Ranzen-3.2.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-3.2.png)
+    ![Boss Ranzen-3.2.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-3.2.webp){: width="1600" height="787" loading="lazy" decoding="async"}
     
 - **Findings**:
     - Likely uncovered text files or documents containing defacement messages or hacking logs related to Boss Ranzen’s activities.
         
-        ![Boss Ranzen-10.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-10.png)
+        ![Boss Ranzen-10.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-10.webp){: width="1600" height="826" loading="lazy" decoding="async"}
         
 - **Details**:
     - This step aimed to find raw data or logs not indexed in standard web searches, a common OSINT technique for uncovering hacker artifacts. Specific results were not detailed in the provided evidence but are assumed to have contributed to the investigation.
@@ -142,22 +142,22 @@ The investigation into Boss Ranzen was conducted using a combination of open-sou
 
 - **Action**: Searched for the alias "Renzaskyi," identified from the Facebook posts.
     
-    ![Boss Ranzen-10.2.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-10.2.png)
+    ![Boss Ranzen-10.2.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-10.2.webp){: width="1600" height="788" loading="lazy" decoding="async"}
     
-    ![Boss Ranzen-3.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-3.png)
+    ![Boss Ranzen-3.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-3.webp){: width="1600" height="827" loading="lazy" decoding="async"}
     
 - **Findings**:
     - Located a GeoNode profile for "Renzaskyi" at https://mapas.mnstate.edu/geonode/people/profile/Renzaskyi/?limit=50&offset=0.
         
-        ![Boss Ranzen-5.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-5.png)
+        ![Boss Ranzen-5.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-5.webp){: width="1600" height="860" loading="lazy" decoding="async"}
         
     - The profile showed no created content but included a username "@" and a profile picture hash.
         
-        ![Boss Ranzen-6.1.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-6.1-1.png)
+        ![Boss Ranzen-6.1.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-6.1-1.webp){: width="1600" height="826" loading="lazy" decoding="async"}
         
 - **Details**:
     
-    ![Boss Ranzen-9.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-9.png)
+    ![Boss Ranzen-9.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-9.webp){: width="1600" height="828" loading="lazy" decoding="async"}
     
     - The profile picture hash (1106d505c6383ddea2adde1c91b33c50) was identified as an MD5 hash of an email address, likely used to generate the identicon.
     - This profile provided a key link between the alias "Renzaskyi" and Boss Ranzen’s broader digital footprint.
@@ -167,9 +167,9 @@ The investigation into Boss Ranzen was conducted using a combination of open-sou
 - **Action**: Used the profile picture hash from the GeoNode profile to search for other profiles.
 - **Findings**:
     
-    ![Boss Ranzen-6.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-6.png)
+    ![Boss Ranzen-6.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-6.webp){: width="1600" height="825" loading="lazy" decoding="async"}
     
-    ![Boss Ranzen-7.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-7.png)
+    ![Boss Ranzen-7.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-7.webp){: width="1600" height="828" loading="lazy" decoding="async"}
     
     - Identified another profile with the same hash, confirming that the same email ID was used across different platforms.
 - **Details**:
@@ -181,11 +181,11 @@ The investigation into Boss Ranzen was conducted using a combination of open-sou
     - Analyzed posts and interactions within the "Jakarta Blackhat" group to understand Boss Ranzen’s context and collaborators.
     - A post on March 31, 2024, detailed a hacking process involving Elfinder, symlinking, and penetrating a main domain (veracruzmuniciplio.gob.mx/dj0at.php), with a mirror link to Boss Ranzen’s archive on Zone-Xsec.
         
-        ![Boss Ranzen-8.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-8.png)
+        ![Boss Ranzen-8.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-8.webp){: width="1600" height="828" loading="lazy" decoding="async"}
         
     - A July 6 post included instructions for using the "Mini Shell By Boss Ranzen," detailing file uploads via a virtual private server (VPS) and browser access, accompanied by terminal outputs and file names like xkit-shell.php.
         
-        ![FB-2.jpg](/assets/img/osint/boss-ranzen/FB-2-1.jpg)
+        ![FB-2.jpg](/assets/img/osint/boss-ranzen/FB-2-1.webp){: width="1130" height="1920" loading="lazy" decoding="async"}
         
 - **Technical Analysis**:
     - Examined the "Mini Shell By Boss Ranzen," a web-based file management tool used for exploiting compromised servers, as seen in posts and terminal screenshots.
@@ -259,11 +259,11 @@ The timeline analysis shows **peak activity in mid-2024** with over 2,800 defa
 
 The associated GitHub account "ghost-exploiter" hosts:
 
-![GH05T666.png](/assets/img/osint/boss-ranzen/GH05T666.png)
+![GH05T666.png](/assets/img/osint/boss-ranzen/GH05T666.webp){: width="1600" height="827" loading="lazy" decoding="async"}
 
-![GH05T666-1.png](/assets/img/osint/boss-ranzen/GH05T666-1.png)
+![GH05T666-1.png](/assets/img/osint/boss-ranzen/GH05T666-1.webp){: width="1600" height="821" loading="lazy" decoding="async"}
 
-![Boss Ranzen-7.2.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-7.2.png)
+![Boss Ranzen-7.2.png](/assets/img/osint/boss-ranzen/Boss_Ranzen-7.2.webp){: width="1600" height="827" loading="lazy" decoding="async"}
 
 - Shell bypass tools for 403 forbidden errors
 - PHP-based file management systems

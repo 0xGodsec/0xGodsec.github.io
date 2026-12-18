@@ -106,11 +106,21 @@
   var modal = document.getElementById("search-modal");
   var input = document.getElementById("search-input");
   var results = document.getElementById("search-results");
+  var statusEl = document.getElementById("search-status");
   var index = null;
   var selected = -1;
+  var lastFocus = null;
+
+  function esc(str) {
+    return String(str).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function announce(msg) { if (statusEl) statusEl.textContent = msg; }
 
   function openSearch() {
     if (!modal) return;
+    lastFocus = document.activeElement;
     modal.hidden = false;
     document.body.style.overflow = "hidden";
     input.value = "";
@@ -127,6 +137,8 @@
     if (!modal) return;
     modal.hidden = true;
     document.body.style.overflow = "";
+    announce("");
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
 
   document.querySelectorAll(".search-open").forEach(function (b) {
@@ -145,6 +157,11 @@
       openSearch();
     } else if (e.key === "Escape" && modal && !modal.hidden) {
       closeSearch();
+    } else if (e.key === "Tab" && modal && !modal.hidden) {
+      var f = modal.querySelectorAll("input, button, a[href]");
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     } else if (modal && !modal.hidden && (e.key === "ArrowDown" || e.key === "ArrowUp")) {
       e.preventDefault();
       var items = results.querySelectorAll("a");
@@ -178,7 +195,7 @@
     input.addEventListener("input", function () {
       var q = input.value.trim().toLowerCase();
       selected = -1;
-      if (!q || !index) { results.innerHTML = ""; return; }
+      if (!q || !index) { results.innerHTML = ""; announce(""); return; }
       var terms = q.split(/\s+/);
       var hits = index
         .map(function (p) { return { p: p, s: score(p, terms) }; })
@@ -186,13 +203,15 @@
         .sort(function (a, b) { return b.s - a.s; })
         .slice(0, 10);
       if (!hits.length) {
-        results.innerHTML = '<li><span class="r-empty">no results for “' + q.replace(/</g, "&lt;") + '”</span></li>';
+        results.innerHTML = '<li><span class="r-empty">no results for “' + esc(q) + '”</span></li>';
+        announce("No results");
         return;
       }
       results.innerHTML = hits.map(function (x) {
-        return '<li><a href="' + x.p.url + '"><span class="r-title">' + x.p.title +
-          '</span><span class="r-meta">' + x.p.date + " · " + x.p.tags + "</span></a></li>";
+        return '<li><a href="' + esc(x.p.url) + '"><span class="r-title">' + esc(x.p.title) +
+          '</span><span class="r-meta">' + esc(x.p.date) + " · " + esc(x.p.tags) + "</span></a></li>";
       }).join("");
+      announce(hits.length + (hits.length === 1 ? " result" : " results"));
     });
   }
 })();

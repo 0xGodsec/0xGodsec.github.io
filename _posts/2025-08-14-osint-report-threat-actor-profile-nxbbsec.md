@@ -17,23 +17,23 @@ NXBBSEC appears to be a hacking group or collective with a significant presence 
 1. **DDoS Attacks**:
     - NXBBSEC has conducted massive DDoS attacks, targeting Thai infrastructure such as the Electronic Resources and E-Resource Centre at Chulalongkorn University, PTT Public Company, and Quality Express Company. These attacks aim to disrupt online services, as evidenced by links to check-host.net reports showing site downtimes.
     
-    ![image](/assets/img/osint/nxbbsec/image.png)
+    ![image](/assets/img/osint/nxbbsec/image.webp){: width="451" height="692" loading="lazy" decoding="async"}
     
     - Example: Messages from June 26, 2025, detail DDoS operations under hashtags like #OpGarudaAshes and #OpThailand.
 2. **Data Leaks**:
     - The group has leaked sensitive data, including a ZIP file named 763caa550916cdce55c8dfd172c9791d67997b242039bb6f880cadb2fca containing compromised data, leaked on August 13, 2025.
     
-    ![image](/assets/img/osint/nxbbsec/image-1.png)
+    ![image](/assets/img/osint/nxbbsec/image-1.webp){: width="1121" height="958" loading="lazy" decoding="async"}
     
     - Another leak includes login credentials for the Police Road Safety - Thailand system, with a username (3501900481464) and password (1464) shared publicly.
 3. **System Exploitation**:
 - NXBBSEC claims to have compromised various systems, with evidence of targeting Thai governmental and institutional entities. Specific instances include the leakage of login credentials for the Police Road Safety - Thailand system on June 26, 2025, suggesting unauthorized access. Additionally, a document leak from krs.psdg-obec.go.th on August 6, 2025, indicates potential exploitation of educational or governmental systems in Thailand.
     
-    ![image](/assets/img/osint/nxbbsec/image-2.png)
+    ![image](/assets/img/osint/nxbbsec/image-2.webp){: width="495" height="954" loading="lazy" decoding="async"}
     
 - The group also mentions ongoing operations against Cambodian systems, as seen in a Khmer-language message on August 13, 2025, ("❗️ចោសៀមពទ្ធ័លួស ដាក់កង់ឡានយកផ្ទះ ពលរដ្ឋខ្មែរ 13/8/2025"), which translates to "Siam police are putting car tires to take the house of Khmer citizens 13/8/2025," hinting at cyber activities tied to border tensions.
 
-![image](/assets/img/osint/nxbbsec/image-3.png)
+![image](/assets/img/osint/nxbbsec/image-3.webp){: width="449" height="964" loading="lazy" decoding="async"}
 
 - Methods likely involve credential harvesting and exploitation of system vulnerabilities, though specific success rates remain unverified in the provided data.
 
@@ -49,7 +49,7 @@ NXBBSEC appears to be a hacking group or collective with a significant presence 
 - **Cambodia Targets**:
     - Mentions of operations against Cambodian systems, including the Ministry, under #OpThailand and #AnonSecKH hashtags.
     
-    ![image](/assets/img/osint/nxbbsec/image-4.png)
+    ![image](/assets/img/osint/nxbbsec/image-4.webp){: width="461" height="960" loading="lazy" decoding="async"}
     
     - A message from August 13, 2025, describes a border incident involving Cambodian citizens, possibly linked to cyber activities.
 - **Data Types**:
@@ -76,21 +76,21 @@ NXBBSEC appears to be a hacking group or collective with a significant presence 
 
 - **Leadership**: A member named SAZZ claims to be the true owner and operator, as per an announcement on August 13, 2025.
     
-    ![X](/assets/img/osint/nxbbsec/X.png)
+    ![X](/assets/img/osint/nxbbsec/X.webp){: width="1600" height="826" loading="lazy" decoding="async"}
     
 - **Affiliations**: Denies being part of Black CYB3R but acknowledges an alliance with AnonSecKH/NXBBSEC. The group operates independently but collaborates with allied teams.
 - **Membership**: The Telegram channel has 790 members, with active engagement from users like "JACKTHERIPPER" and "Bak1s".
 - **X Presence**: Accounts like @NXBBSECHACKER and @NXBBSEC show suspension or leadership claims, with posts detailing operations and announcements.
 
-![Screenshot 2025-08-13 223945](/assets/img/osint/nxbbsec/Screenshot_2025-08-13_223945.png)
+![Screenshot 2025-08-13 223945](/assets/img/osint/nxbbsec/Screenshot_2025-08-13_223945.webp){: width="1600" height="826" loading="lazy" decoding="async"}
 
-![X 2](/assets/img/osint/nxbbsec/X_2.png)
+![X 2](/assets/img/osint/nxbbsec/X_2.webp){: width="1600" height="826" loading="lazy" decoding="async"}
 
 ## Observations
 
 - The group uses a mix of offensive cyber tactics (DDoS, exploitation) and propaganda (misinformation correction, public shaming).
 
-![image](/assets/img/osint/nxbbsec/image-5.jpg)
+![image](/assets/img/osint/nxbbsec/image-5.webp){: width="1080" height="1078" loading="lazy" decoding="async"}
 
 - Their operations are well-documented on Telegram and X, suggesting a strategy to gain notoriety.
 - The focus on Thailand and Cambodia may be geopolitically motivated.

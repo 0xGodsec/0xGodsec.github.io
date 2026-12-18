@@ -20,25 +20,25 @@ image: /assets/img/osint/nrstsec/image.png
 1. DDOS Attack:
     - Downed https://www.tnnthailand.com/ on August 4, 2025, with a report at https://check-host.net/check-report/2b0f9647k12f.
     
-    ![image](/assets/img/osint/nrstsec/image.png)
+    ![image](/assets/img/osint/nrstsec/image.webp){: width="1584" height="967" loading="lazy" decoding="async"}
     
     - Zone-XSEC records 11 total defacements, including homepages.
     
-    ![zone-xsec](/assets/img/osint/nrstsec/zone-xsec.png)
+    ![zone-xsec](/assets/img/osint/nrstsec/zone-xsec.webp){: width="1600" height="572" loading="lazy" decoding="async"}
     
 2. **Data Breaches and Credential Leaks**:
     - The email mneng676@gmail.com appears across multiple compromised data sets (CDS, CB, UB), with passwords like NRSTSEC1285. This suggests a targeted or opportunistic harvesting of credentials.
     - Leaked documents (redcloud.txt, MIXED.txt, 100K CELESTIAL PRIVATE UP FROM LOGS 1.txt, etc.) contain over 100,000 credential pairs, indicating a large-scale data breach operation, potentially involving NRSTSEC or affiliated groups.
     - 93 compromised entries for mneng676@gmail.com, with passwords like nengzin1285, leaked since February 20, 2023.
     
-    ![image](/assets/img/osint/nrstsec/image-1.png)
+    ![image](/assets/img/osint/nrstsec/image-1.webp){: width="976" height="942" loading="lazy" decoding="async"}
     
 3. **Social Engineering**:
     - Targeted login pages (e.g., Google, GitHub) and Android URLs suggest phishing campaigns.
         
-        ![image](/assets/img/osint/nrstsec/image-2.png)
+        ![image](/assets/img/osint/nrstsec/image-2.webp){: width="1600" height="826" loading="lazy" decoding="async"}
         
-        ![Chatlog profile](/assets/img/osint/nrstsec/Chatlog_profile.png)
+        ![Chatlog profile](/assets/img/osint/nrstsec/Chatlog_profile.webp){: width="1600" height="825" loading="lazy" decoding="async"}
         
 
 ## Compromised Systems
