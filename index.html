@@ -20,7 +20,7 @@ description: Cybersecurity blog & portfolio — offensive security research, wri
         <div><span class="p">~$</span> <span class="cmd">whoami</span></div>
         <div class="out">godsec — security researcher</div>
         <div><span class="p">~$</span> <span class="cmd">cat ./focus.txt</span></div>
-        <div class="out">web · ad · red team · osint · malware</div>
+        <div class="out">active directory · ctf · osint</div>
         <div><span class="p">~$</span> <span class="cmd">ls ~/blog | wc -l</span></div>
         <div class="out">{{ site.posts | size }} writeups and counting</div>
         <div><span class="p">~$</span> <span class="cmd">./start.sh</span><span class="cursor" style="color:var(--accent)">▊</span></div>
@@ -44,13 +44,23 @@ description: Cybersecurity blog & portfolio — offensive security research, wri
 <section class="section wrap">
   <div class="section-head"><h2>topics</h2></div>
   <div class="grid grid-3">
-    {% assign topics = "Web App Pentesting|Attacking OWASP Top 10, auth flaws, and real-world web bugs.;;Active Directory|Kerberos abuse, lateral movement, and domain dominance.;;Red Teaming|Adversary emulation, C2, and evasion tradecraft.;;Bug Bounty|Recon workflows and high-impact vulnerability hunting.;;Malware Analysis|Static & dynamic triage, unpacking, and IOCs.;;OSINT & Threat Intel|Recon, attribution, and intelligence tradecraft." | split: ";;" %}
-    {% for t in topics %}
-      {% assign parts = t | split: "|" %}
-      <a class="topic-card" href="{{ '/tags/' | relative_url }}">
-        <h3>{{ parts[0] }}</h3>
-        <p>{{ parts[1] }}</p>
-      </a>
-    {% endfor %}
+    {% assign ad_count = site.tags["active-directory"] | size %}
+    {% assign ctf_count = site.categories["CTF"] | size %}
+    {% assign osint_count = site.categories["OSINT"] | size %}
+    <a class="topic-card" href="{{ '/tags/' | relative_url }}#active-directory">
+      <h3>Active Directory</h3>
+      <p>Kerberoasting, ACL abuse, AD CS, and full chains to Domain Admin.</p>
+      <p class="topic-count">{{ ad_count }} posts →</p>
+    </a>
+    <a class="topic-card" href="{{ '/categories/' | relative_url }}#ctf">
+      <h3>CTF &amp; Lab Walkthroughs</h3>
+      <p>OffSec Proving Grounds, Hack The Box, and TryHackMe machines, step by step.</p>
+      <p class="topic-count">{{ ctf_count }} posts →</p>
+    </a>
+    <a class="topic-card" href="{{ '/categories/' | relative_url }}#osint">
+      <h3>OSINT &amp; Threat Intel</h3>
+      <p>Hacktivist and threat-actor profiles, infrastructure mapping, and attribution.</p>
+      <p class="topic-count">{{ osint_count }} posts →</p>
+    </a>
   </div>
 </section>

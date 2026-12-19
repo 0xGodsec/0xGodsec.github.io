@@ -247,6 +247,7 @@ html[data-theme="light"] .ic-moon { display: none; }
 .topic-card:hover { text-decoration: none; border-color: var(--accent-2); }
 .topic-card h3 { margin: 0 0 .3rem; font-size: .95rem; color: var(--accent-2); }
 .topic-card p { margin: 0; font-size: .85rem; color: var(--text-dim); }
+.topic-card .topic-count { margin-top: .6rem; font-family: "JetBrains Mono", monospace; font-size: .75rem; color: var(--accent); }
 
 /* ---------------- post ---------------- */
 .progress-track { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 60; background: transparent; }

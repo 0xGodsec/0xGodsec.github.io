@@ -7,7 +7,7 @@ description: Who is Godsec — background, certifications, and experience.
 
 ## whoami
 
-I'm **Godsec**, a security consultant with 3+ years in penetration testing and red teaming.
+I'm **Godsec**, an **OSCP**-certified security consultant with 3+ years in penetration testing and red teaming.
 I started in a **SOC**, so I know what defenders watch for, and I use that on the offensive side.
 
 This blog is where I write up what I learn: Active Directory attacks, CTF and lab walkthroughs,
