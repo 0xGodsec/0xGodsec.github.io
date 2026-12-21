@@ -1,16 +1,16 @@
 /* Rouge syntax highlighting — terminal palette, themable via data-theme */
 
 :root, html[data-theme="dark"] {
-  --syn-text: #d4cbcc;
-  --syn-comment: #7a6a6c;
-  --syn-keyword: #ff6b9a;
+  --syn-text: #c7d2d0;
+  --syn-comment: #5d6b68;
+  --syn-keyword: #ff7ab2;
   --syn-string: #a8e07e;
   --syn-number: #ffb454;
-  --syn-func: #ff9e7a;
+  --syn-func: #56d1c9;
   --syn-const: #d2a6ff;
-  --syn-var: #d4cbcc;
+  --syn-var: #c7d2d0;
   --syn-error: #ff6b81;
-  --syn-prompt: #ff3b4f;
+  --syn-prompt: #3ddc97;
 }
 html[data-theme="light"] {
   --syn-text: #263230;
@@ -18,11 +18,11 @@ html[data-theme="light"] {
   --syn-keyword: #a3236f;
   --syn-string: #2f7d33;
   --syn-number: #9a5b12;
-  --syn-func: #b03a1c;
+  --syn-func: #0f7c8c;
   --syn-const: #6f42c1;
   --syn-var: #263230;
   --syn-error: #c0304a;
-  --syn-prompt: #b3122e;
+  --syn-prompt: #0b7a53;
 }
 
 .highlight {

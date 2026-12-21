@@ -1,47 +1,45 @@
 /* ==================================================================
-   godsec — red-team crimson theme
+   godsec — terminal-inspired theme
    ================================================================== */
 
 :root,
 html[data-theme="dark"] {
-  --bg: #0c0a0b;
-  --bg-alt: #120e0f;
-  --panel: #181214;
-  --border: #2d2225;
-  --text: #d4cbcc;
-  --text-dim: #998b8d;
-  --heading: #f5eded;
-  --accent: #ff3b4f;
-  --accent-2: #ff8a70;
-  --accent-dim: rgba(255, 59, 79, 0.13);
-  --danger: #ff5fa2;
+  --bg: #0b0f10;
+  --bg-alt: #0f1416;
+  --panel: #131a1c;
+  --border: #222d30;
+  --text: #c7d2d0;
+  --text-dim: #8a9793;
+  --heading: #eef5f2;
+  --accent: #3ddc97;
+  --accent-2: #56d1c9;
+  --accent-dim: rgba(61, 220, 151, 0.13);
+  --danger: #ff6b81;
   --warn: #ffb454;
-  --ok: #4ade80;
-  --code-bg: #100c0d;
-  --shadow: rgba(0, 0, 0, 0.6);
-  --selection: rgba(255, 59, 79, 0.28);
-  --header-bg: rgba(12, 10, 11, 0.82);
-  --on-accent: #160306;
+  --code-bg: #0d1315;
+  --shadow: rgba(0, 0, 0, 0.55);
+  --selection: rgba(61, 220, 151, 0.25);
+  --header-bg: rgba(11, 15, 16, 0.82);
+  --on-accent: #04140c;
 }
 
 html[data-theme="light"] {
-  --bg: #faf7f7;
-  --bg-alt: #f3eded;
+  --bg: #f7f9f8;
+  --bg-alt: #eef2f1;
   --panel: #ffffff;
-  --border: #e6dbdc;
-  --text: #2e2526;
-  --text-dim: #6a5b5d;
-  --heading: #170e0f;
-  --accent: #b3122e;
-  --accent-2: #b03a1c;
-  --accent-dim: rgba(179, 18, 46, 0.09);
-  --danger: #9d1f6b;
+  --border: #dde5e2;
+  --text: #263230;
+  --text-dim: #5b6a66;
+  --heading: #0e1614;
+  --accent: #0b7a53;
+  --accent-2: #0f7c8c;
+  --accent-dim: rgba(11, 122, 83, 0.10);
+  --danger: #c0304a;
   --warn: #9a5b12;
-  --ok: #1f7a3d;
-  --code-bg: #f6f0f0;
-  --shadow: rgba(40, 15, 20, 0.13);
-  --selection: rgba(179, 18, 46, 0.16);
-  --header-bg: rgba(250, 247, 247, 0.85);
+  --code-bg: #f1f5f3;
+  --shadow: rgba(20, 40, 35, 0.13);
+  --selection: rgba(11, 122, 83, 0.16);
+  --header-bg: rgba(247, 249, 248, 0.85);
   --on-accent: #ffffff;
 }
 
@@ -264,7 +262,7 @@ html[data-theme="light"] .ic-moon { display: none; }
   font-family: "JetBrains Mono", monospace; font-size: .82rem; color: var(--text-dim);
 }
 .difficulty { padding: .05rem .55rem; border-radius: 99px; border: 1px solid var(--border); }
-.difficulty-easy { color: var(--ok); }
+.difficulty-easy { color: var(--accent); }
 .difficulty-medium { color: var(--warn); }
 .difficulty-hard, .difficulty-insane { color: var(--danger); }
 
