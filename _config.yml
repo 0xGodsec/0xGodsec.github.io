@@ -82,3 +82,8 @@ exclude:
   - vendor
   - .gitignore
   - push_blog.bat
+  # images of unpublished posts (remove these lines if the posts are republished)
+  - assets/img/osint/SukaLebok06_*
+  - assets/img/osint/Real_Name_Of_*
+  - assets/img/osint/NightSpire_1.webp
+  - assets/img/osint/Screenshot_2025-07-*

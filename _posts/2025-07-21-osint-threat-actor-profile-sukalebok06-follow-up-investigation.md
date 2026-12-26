@@ -1,4 +1,5 @@
 ---
+published: false
 title: 'OSINT Threat Actor Profile – SukaLebok06 (Follow-Up Investigation)'
 description: "Follow-up OSINT profile of SukaLebok06 of the Sunda Cyber collective — digital footprint, PentryzaAI links, and threat assessment via StealthMole."
 date: 2025-07-21 09:00:00 +0000
