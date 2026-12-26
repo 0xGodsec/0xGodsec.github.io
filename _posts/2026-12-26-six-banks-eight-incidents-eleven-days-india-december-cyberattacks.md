@@ -4,6 +4,7 @@ description: "Six Indian banks disclosed eight cyber incidents between 14 and 24
 date: 2026-12-26 09:00:00 +0000
 categories: [OSINT]
 tags: [osint, threat-intel, banking, india, incident-analysis]
+redirect_from: /blog/india-december-2026-bank-cyberattacks/
 ---
 
 Between 14 and 24 December 2026, six Indian banks told regulators or the public about eight separate cyber incidents. Only two confirmed that money was taken: Bank of Maharashtra lost about ₹92.5 crore, and CSB Bank found unauthorised transactions it has not yet quantified.
