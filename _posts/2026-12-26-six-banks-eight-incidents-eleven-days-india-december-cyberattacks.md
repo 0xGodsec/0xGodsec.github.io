@@ -28,6 +28,8 @@ Eight disclosures from six banks, newest first. Bank of India reported three sep
 
 Bank of Baroda also made headlines over a claimed 5TB data leak, but it is [not in the count](#why-bank-of-baroda-isnt-in-the-count-25-december) because the bank denies a new breach.
 
+SBI Life Insurance isn’t counted either, as it is an insurer, not a bank. On 24 December it [reported a suspected security event](https://www.newindianexpress.com/business/2026/Dec/24/boi-temporarily-halts-digital-fund-transfers-after-cyber-incident-sbi-life-reports-security-event) on an internet-facing application after unusually high traffic from a few IP addresses. It [blocked them](https://www.business-standard.com/companies/news/boi-halts-fund-transfers-after-cyber-scare-sbi-life-flags-security-event-126122500091_1.html) and said it had seen no other suspicious activity.
+
 ## The other five banks, one by one
 
 ### Kotak Mahindra Bank: suspicious activity in the cloud (14 December)
@@ -149,6 +151,8 @@ If you bank with any of these lenders, a few habits cut your risk, whatever caus
 - [Bhaskar English: the 5TB Bank of Baroda claim](https://www.bhaskarenglish.in/business/news/bank-baroda-bank-india-cyberattack-data-leak-sbi-security-breach-140093933.html)
 - [ABP Live: Bank of Baroda claim not verified](https://news.abplive.com/business/bank-of-baroda-data-leak-hacker-claims-5tb-customer-data-stolen-1881672)
 - [Mint: Bank of Baroda’s July 2026 disclosure](https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html)
+- [The New Indian Express: SBI Life reports a suspected security event](https://www.newindianexpress.com/business/2026/Dec/24/boi-temporarily-halts-digital-fund-transfers-after-cyber-incident-sbi-life-reports-security-event)
+- [Business Standard: SBI Life blocks suspicious IP addresses](https://www.business-standard.com/companies/news/boi-halts-fund-transfers-after-cyber-scare-sbi-life-flags-security-event-126122500091_1.html)
 - [The Hacker News: NemesIIS exploited within hours of disclosure](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html)
 - [The Hacker News: NemesIIS under mass exploitation](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html)
 
