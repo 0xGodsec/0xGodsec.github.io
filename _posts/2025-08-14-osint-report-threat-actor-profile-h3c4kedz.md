@@ -149,7 +149,7 @@ H3C4KEDZ’s actions are driven by the Cambodia-Thailand border conflict, with a
 ### Indicators of Compromise (IOCs)
 
 - **URLs**: `~~github.com/H3c4kedz~~`, `~~specialtraining.bop.police.go.th~~`, `~~awgateasean.doae.go.th~~`, `~~h3c4kedz.com~~`.
-- **Emails**: `~~nongxuanfamily@gmail.com~~` (from stealth mole data).
+- **Emails**: `~~non****family@gmail.com~~` (from stealth mole data).
 - **Hashtags**: `#OpThailand` `#Op_thailand2025` etc
 - **User IDs**: -1002888167044 (Telegram channel).
 

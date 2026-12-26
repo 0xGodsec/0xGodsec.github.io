@@ -25,7 +25,7 @@ NXBBSEC appears to be a hacking group or collective with a significant presence 
     
     ![StealthMole link graph for NXBBSEC Telegram channels, highlighting a leaked ZIP file hash](/assets/img/osint/nxbbsec/image-1.webp){: width="1121" height="958" loading="lazy" decoding="async"}
     
-    - Another leak includes login credentials for the Police Road Safety - Thailand system, with a username (3501900481464) and password (1464) shared publicly.
+    - Another leak includes login credentials for the Police Road Safety - Thailand system, with a username and password shared publicly (redacted here).
 3. **System Exploitation**:
 - NXBBSEC claims to have compromised various systems, with evidence of targeting Thai governmental and institutional entities. Specific instances include the leakage of login credentials for the Police Road Safety - Thailand system on June 26, 2025, suggesting unauthorized access. Additionally, a document leak from krs.psdg-obec.go.th on August 6, 2025, indicates potential exploitation of educational or governmental systems in Thailand.
     
