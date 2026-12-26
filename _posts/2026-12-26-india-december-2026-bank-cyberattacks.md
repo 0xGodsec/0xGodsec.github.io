@@ -1,5 +1,5 @@
 ---
-title: "Eight Incidents in Eleven Days: India’s December 2026 Bank Cyberattacks"
+title: "Six Banks, Eight Incidents, Eleven Days: India’s December of Cyberattacks"
 description: "Six Indian banks disclosed eight cyber incidents between 14 and 24 December 2026. What happened at each, the ₹92.5 crore MahaPay fraud, common themes, and lessons for defenders."
 date: 2026-12-26 09:00:00 +0000
 categories: [OSINT]
