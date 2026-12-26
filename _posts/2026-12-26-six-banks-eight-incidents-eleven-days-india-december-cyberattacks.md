@@ -26,7 +26,7 @@ Eight disclosures from six banks, newest first. Bank of India reported three sep
 | 19 Dec | [Bank of Maharashtra](https://www.businesstoday.in/india/story/bank-of-maharashtra-cyber-fraud-6-detained-rs15-crore-frozen-pune-police-probe-1100-accounts-574995-2026-12-22) | Fraudulent transfers out of corporate accounts through its MahaPay platform, 14–17 December. | About ₹92.5 crore |
 | 14 Dec | [Kotak Mahindra Bank](https://playciso.com/blog/indian-banks-cyber-incidents-december-2026) | Suspicious activity in parts of its cloud infrastructure. Net banking, mobile banking and UPI paused, then restored. | None found |
 
-Bank of Baroda also made headlines after claims of a 5TB data leak. On 25 December it said there was no new breach; the claims referred to its July 2026 incident.
+Bank of Baroda also made headlines over a claimed 5TB data leak, but it is [not in the count](#why-bank-of-baroda-isnt-in-the-count-25-december) because the bank denies a new breach.
 
 ## The other five banks, one by one
 
@@ -67,6 +67,15 @@ The bank’s messaging was not consistent. During the outage it told customers t
 CSB Bank, based in Kerala, is the only lender besides Bank of Maharashtra to confirm money moving without permission. Its stock exchange filing on 24 December said it had found unauthorised transactions in certain customer accounts, which it suspects came from a cyber incident.
 
 The bank paused some digital banking services and has since restored them. It says it has protected the affected customers and that the incident had no material impact on the bank or its finances. It has not said how many accounts were hit, how much money was involved, or whether customers have been refunded.
+
+### Why Bank of Baroda isn’t in the count (25 December)
+{: #why-bank-of-baroda-isnt-in-the-count-25-december}
+
+Several lists of December’s bank attacks include Bank of Baroda. This post doesn’t count it, because the bank denies a new breach.
+
+A hacker using the name “Mr_Racoon” [claimed on a breach forum](https://www.bhaskarenglish.in/business/news/bank-baroda-bank-india-cyberattack-data-leak-sbi-security-breach-140093933.html) to have about 5TB of customer data, including account-opening forms, identity photos and loan documents. The claim [has not been independently verified](https://news.abplive.com/business/bank-of-baroda-data-leak-hacker-claims-5tb-customer-data-stolen-1881672).
+
+On 25 December the bank [told the stock exchanges](https://legal.economictimes.indiatimes.com/news/corporate-business/bank-of-baroda-says-no-fresh-data-leak-links-reports-to-july-2026-incident/137053118) there was no evidence of a fresh incident, and linked the reports to July 2026. Back then, [a stolen login session for an employee’s email account](https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html) gave attackers access to some SharePoint files, which were later published on the dark web.
 
 ## The big one: Bank of Maharashtra and MahaPay
 
@@ -136,6 +145,10 @@ If you bank with any of these lenders, a few habits cut your risk, whatever caus
 - [College Simplified: December incidents, including Indian Bank](https://collegesimplified.in/blogs/multiple-indian-banks-face-cybersecurity-incidents-in-december-2026-what-customers-need-to-know)
 - [PlayCISO: Kotak Mahindra and five banks compared](https://playciso.com/blog/indian-banks-cyber-incidents-december-2026)
 - [The Logical Indian: Bank of Baroda clarification](https://thelogicalindian.com/fresh-cyberattacks-target-banks-138599/)
+- [ET LegalWorld: Bank of Baroda says no fresh data leak](https://legal.economictimes.indiatimes.com/news/corporate-business/bank-of-baroda-says-no-fresh-data-leak-links-reports-to-july-2026-incident/137053118)
+- [Bhaskar English: the 5TB Bank of Baroda claim](https://www.bhaskarenglish.in/business/news/bank-baroda-bank-india-cyberattack-data-leak-sbi-security-breach-140093933.html)
+- [ABP Live: Bank of Baroda claim not verified](https://news.abplive.com/business/bank-of-baroda-data-leak-hacker-claims-5tb-customer-data-stolen-1881672)
+- [Mint: Bank of Baroda’s July 2026 disclosure](https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html)
 - [The Hacker News: NemesIIS exploited within hours of disclosure](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html)
 - [The Hacker News: NemesIIS under mass exploitation](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html)
 
