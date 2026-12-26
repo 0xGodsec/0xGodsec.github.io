@@ -11,7 +11,7 @@ image: /assets/img/osint/nrstsec/image.png
 ## Overview
 
 - **Group Name**: NRSTSEC
-- **Associated Email**: mneng676@gmail.com
+- **Associated Email**: `mn****@gmail.com`
 - **Activity Period**: Breaches and leaks span from 2023 to 2025, with recent activity noted in August 2025.
 - **Communication Channels**: Primarily via Telegram (nrstsec_official), with additional context from leaked combo files linked to private cloud services.
 
@@ -27,9 +27,9 @@ image: /assets/img/osint/nrstsec/image.png
     ![Zone-Xsec attacker archive for NRSTSEC listing 11 homepage defacements from 2024–2025](/assets/img/osint/nrstsec/zone-xsec.webp){: width="1600" height="572" loading="lazy" decoding="async"}
     
 2. **Data Breaches and Credential Leaks**:
-    - The email mneng676@gmail.com appears across multiple compromised data sets (CDS, CB, UB), with reused passwords. This suggests a targeted or opportunistic harvesting of credentials.
+    - The email `mn****@gmail.com` appears across multiple compromised data sets (CDS, CB, UB), with reused passwords. This suggests a targeted or opportunistic harvesting of credentials.
     - Leaked documents (redcloud.txt, MIXED.txt, 100K CELESTIAL PRIVATE UP FROM LOGS 1.txt, etc.) contain over 100,000 credential pairs, indicating a large-scale data breach operation, potentially involving NRSTSEC or affiliated groups.
-    - 93 compromised entries for mneng676@gmail.com, leaked since February 20, 2023.
+    - 93 compromised entries for `mn****@gmail.com`, leaked since February 20, 2023.
     
     ![StealthMole compromised dataset search for the NRSTSEC email, showing 93 stealer-log results with passwords and IPs redacted](/assets/img/osint/nrstsec/image-1.webp){: width="976" height="942" loading="lazy" decoding="async"}
     
@@ -60,7 +60,7 @@ image: /assets/img/osint/nrstsec/image.png
 
 ## Timeline of Key Events
 
-- **2023-02-20**: Initial compromise of mneng676@gmail.com credentials.
+- **2023-02-20**: Initial compromise of `mn****@gmail.com` credentials.
 - **2024-07-16 to 2025-08-05**: Increased activity, peaking in August 2025.
 - **2024-06-14 to 2025-02-20**: Escalating credential leaks, with UB data showing recent activity.
 - **2025-08-04**: TNN Thailand defacement, a public milestone.

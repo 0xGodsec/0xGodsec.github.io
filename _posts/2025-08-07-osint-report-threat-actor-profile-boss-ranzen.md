@@ -364,7 +364,7 @@ Boss Ranzen demonstrates **critically poor operational security**:
 - **Usernames:** RanzenDotID, *ranzendotid, ranzendotid*
 - **File Signatures:** "Mini Shell By Boss Ranzen"
 - **Avatar Hash:** Blue power button identicon
-- **Email Patterns:** gh05texp[.]@gmail.com,
+- **Email Patterns:** `gh****@gmail.com`
 
 ## Conclusion:
 
